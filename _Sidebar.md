@@ -10,4 +10,5 @@
 
 > ## Other Information
 
+- [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
 - [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
