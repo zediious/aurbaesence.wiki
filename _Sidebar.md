@@ -2,7 +2,7 @@
 
 > ## Playing Galactic Drive
 
-- [Beginning the Mod List](https://github.com/zediious/galacticdrive/wiki/Beginning-the-Modpack)
+- [Beginning the Mod List](https://github.com/zediious/tpfz-sprinkles/wiki/Beginning-the-Mod-List)
 
 > ## Notable Mods
 
