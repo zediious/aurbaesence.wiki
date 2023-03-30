@@ -7,3 +7,7 @@
 > ## Notable Mods
 
 - WIP
+
+> ## Other Information
+
+- [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
