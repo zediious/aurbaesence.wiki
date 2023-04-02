@@ -2,6 +2,7 @@
 
 > ## Playing TPF - Zediious Sprinkles
 
+- [Clean your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/CleanSkyrim)
 - [Installing the Mod List](https://github.com/zediious/tpfz-sprinkles/wiki/Installation)
 
 > ## Notable Mods
