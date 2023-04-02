@@ -35,7 +35,9 @@ If Wabbajack fails to download a particular mod, it means that the mod has likel
 ### Launching Mod Organizer 2
 1. Navigate to C:\tpfzs (or wherever you installed the mod list) and open ModOrganizer.exe.
 
-2. A dialogue will appear and ask if you want to associate Mod Organizer with nxm links. Click **Yes.**
+2. If you don't have Microsoft VC_Redist installed, you may see an error. You can download the latest versions [here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
+
+3. A dialogue will appear and ask if you want to associate Mod Organizer with nxm links. Click **Yes.**
 
 ### ENB
 ENB is not required per say to use this mod list, but many visual mods in the list rely on ENB and may not work properly without it. As such, there is currently no support for removing the ENB. It is possible to do such, by simply disabling the ENB related mods in the load order, but I cannot offer support if you do this. As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
