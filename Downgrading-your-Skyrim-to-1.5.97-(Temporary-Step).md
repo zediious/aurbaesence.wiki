@@ -7,3 +7,5 @@ This list runs on Skyrim 1.5.97. In order to use it, your Skyrim installation ne
 3) Click the green **Start Patching** button.
 
 4) Do not click anything while the patcher is working. It will take some time to complete. Once you see the **"Finished Patching, enjoy your game!"** message, you can close the application.
+
+## [NEXT -> Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
