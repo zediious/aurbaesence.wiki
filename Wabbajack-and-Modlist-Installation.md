@@ -51,7 +51,7 @@ You are welcome to change the other MCM configurations as you wish, especially h
 
 ### Final Thoughts & Best Practices
 
-- If you are not familiar with the contents of this modlist, you can view the **Notable Mods** sections in the Wiki sidebar. Soon, I will also create a spreadsheet where you can get direct links to all the mods in the list. You can also view the Load Order Library list at the link above to view the full mod list.
+- If you are not familiar with the contents of this modlist, you can view the **Playing the Mod List** sections in the Wiki sidebar. Soon, I will also create a spreadsheet where you can get direct links to all the mods in the list. You can also view the Load Order Library list at the link above to view the full mod list.
 - Quicksaves are automatically turned into Manual Saves. It is recommended to save **early** and **often**. Every 15 minutes and before interacting with quest NPCs, quest objects, and entering new zones should be sufficient. **Old saves can be deleted, but forgetting to save loses progress forever!**
 - Wabbajack supports updating/upgrading over an existing installation, but it will automatically delete any files that aren’t used for the modlist installation. This means if you have changed the modlist in any way, Wabbajack will delete those changes and **may even delete your saves.** Keep backups of any changes you do make (as ill-advised as making changes may be).
 - **NEVER** save right after a loading screen. Wait 30 seconds before saving to let scripts finish executing.
