@@ -22,7 +22,7 @@ Once complete, Wabbajack will say “Installation complete! You may exit the pro
 
 If Wabbajack fails to download a particular mod, it means that the mod has likely been updated. This also means that an update to the mod list is imminent. Be patient and wait for the new release. **Do not ask other people to share older files as this is a violation of the Nexus ToS.**  
 
-## Post-Wabbajack Install
+## Post-Mod List Install
 
 ### Launching Mod Organizer 2
 1. Navigate to C:\tpfzs (or wherever you installed the mod list) and open ModOrganizer.exe.
