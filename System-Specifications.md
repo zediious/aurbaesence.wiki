@@ -12,3 +12,5 @@ If you have worse specifications, you can manually disable ENB and many of the t
 Skyrim is very heavy on processors. Generally, anything above 3GHz should be fine but I can’t guarantee it. I would also recommend 6GB of RAM, however as shown above it is possible to run this list with 4GB of VRAM. When doing so, you may be exposed to occasional VRAM related crashes during extremely heavy moments. In my experience, I am able to play 3+ hour long sessions on this list with no crashes, only very rarely do these crashes occur. While playing the game with 4GB VRAM, we are almost always dipping into our pagefile, runnning at 3.9/4GB of VRAM usage.
 
 Again, I HIGHLY recommend that you have 6GB of VRAM when running this list. It will make for a better time overall, but you absolutely can use less.
+
+## [NEXT -> Clean your Skyrim Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-Skyrim-Installation)
