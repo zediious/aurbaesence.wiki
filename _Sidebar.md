@@ -16,3 +16,4 @@
 
 - [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
 - [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
+- [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
