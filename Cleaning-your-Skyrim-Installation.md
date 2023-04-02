@@ -10,6 +10,6 @@ As with any modlist, it is strongly recommended that you start with a clean, unm
 4. In Steam, set Skyrim: Special Edition to update only when opened. (Right-click > Properties… > Updates > Automatic updates > Only update this game when I launch it)
 5. Launch Skyrim SE to create any INI or registry entries the game needs. Immediately exit after the launcher has successfully selected a graphics preset for your hardware. The INIs will be overwritten by the ones included in the Wabbajack installer.
 
-You should update your Skyrim to the latest version before installing. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version.
+You should update your Skyrim to the latest version before installing. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version. In the next step, you will downgrade Skyrim to the needed version (temporary step).
 
 ## [NEXT -> Downgrading Skyrim (Temporary Step)](https://github.com/zediious/tpfz-sprinkles/wiki/Downgrading-your-Skyrim-to-1.5.97-(Temporary-Step))
