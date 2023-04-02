@@ -13,4 +13,4 @@ Skyrim is very heavy on processors. Generally, anything above 3GHz should be fin
 
 Again, I HIGHLY recommend that you have 6GB of VRAM when running this list. It will make for a better time overall, but you absolutely can use less.
 
-## [NEXT -> Clean your Skyrim Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-Skyrim-Installation)
+## [NEXT -> Clean your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-Skyrim-Installation)
