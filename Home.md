@@ -6,7 +6,11 @@ Current version: 4/1/2023 v0.4006
 
 ## Preface
 
-*writing in progress* 
+*writing in progress, highlighting some points to expand upon* 
+
+This list is geared around playing in 1st person, but does not require you to do so.
+
+Huge emphasis on large amount of custom weapons and armors in leveled lists
 
 ### Warnings/Disclaimers
 
