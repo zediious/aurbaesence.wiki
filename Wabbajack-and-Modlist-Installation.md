@@ -42,9 +42,13 @@ The hard part is now over. Carry on, the end is in sight!
 
 ### The MCM Settings
 
-By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings.
+By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings. You will, however, need to configure the MCM for two mods;
 
-You will, however, need to configure the MCM for **Thieves Guild Requirements** yourself, as MCM Recorder fails to configure this mod due to some issues with how TGR has created it's MCM. The Alternate Locations for Gems setting from this mod currently has an issue where a gem in The Frozen Hearth (Winterhold inn) will be placed outside of the building bounds. This can easily be fetched using the TCL console command, but you may want to avoid this setting until I have created a patch and released a new version with that patch.
+**Thieves Guild Requirements**
+- MCM Recorder fails to configure this mod due to some issues with how TGR has created it's MCM. The Alternate Locations for Gems setting from this mod currently has an issue where a gem in The Frozen Hearth (Winterhold inn) will be placed outside of the building bounds. This can easily be fetched using the TCL console command, but you may want to avoid this setting until I have created a patch and released a new version with that patch.
+
+**DynDOLOD**:
+- After you have entered an exterior world space for the first time, DynDOLOD will enable. You can then edit the MCM configuration to modify your tree render distance among other settings. These configuration options can have a drastic effect on performance, so change them wisely.
 
 You are welcome to change the other MCM configurations as you wish, especially hotkeys. Do note, however, that some options may change the experience drastically, or introduce bugs that are alleviated by disabling that setting. If you are unsure, please ask in our Discord about the setting.
 
