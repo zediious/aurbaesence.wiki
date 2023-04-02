@@ -10,12 +10,10 @@ As with any modlist, it is strongly recommended that you start with a clean, unm
 
 3. Install Skyrim: Special Edition.
 
-4. Install Skyrim: Special Edition Creation Kit (also on Steam)
+4. In Steam, set Skyrim: Special Edition to update only when opened. (Right-click > Properties… > Updates > Automatic updates > Only update this game when I launch it)
 
-5. In Steam, set Skyrim: Special Edition to update only when opened. (Right-click > Properties… > Updates > Automatic updates > Only update this game when I launch it)
+5. Launch Skyrim SE to create any INI or registry entries the game needs. Immediately exit after the launcher has successfully selected a graphics preset for your hardware. The INIs will be overwritten by the ones included in the Wabbajack installer.
 
-6. Launch Skyrim SE to create any INI or registry entries the game needs. Immediately exit after the launcher has successfully selected a graphics preset for your hardware. The INIs will be overwritten by the ones included in the Wabbajack installer.
-
-You should update your Skyrim to the latest version before installing. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version.
+Your Skyrim should be updated to the latest version before installing the list. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version.
 
 ## [NEXT -> Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
