@@ -34,13 +34,36 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 # Movement and Combat
 
 ### L-ALT
-- Jump
+- Jump.
 
 ### L-SHIFT
-- Sprint
+- Sprint.
+
+### Mouse RIGHT-CLICK
+- Power Attack (**IMPORTANT:** when using magic, power attacking is done like vanilla, by holding LEFT-CLICK).
+
+### Mouse BUTTON-4 (the mouse button closer to you on most mice)
+- Block (can be used when dual-wielding or when you otherwise couldn't block).
+
+### Mouse BUTTON-5 (the mouse button further from you on most mice)
+- Target Lock-On.
 
 ### SPACE
-- Perform a step dodge
+- Perform a step dodge.
 
 ### Double-tap SPACE
-- Perform a roll dodge
+- Perform a roll dodge.
+
+### COMMA
+- Perform an animated taunt, which will temporarily boost your stats.
+
+# General Gameplay
+
+### H
+- Open the Follower Command Menu, where you can perform a number of functions with all or a selected amount of your followers.
+
+### L
+- Turn your Quick Light on/off (whether this light is a Candlelight spell or a lantern can be configured in the Quick Light MCM).
+
+### ACTIVATE while sneaking and looking at owned horse
+- Access your Horse's saddlebags, for some additional storage
