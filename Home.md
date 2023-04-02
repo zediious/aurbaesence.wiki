@@ -31,7 +31,7 @@ This list **requires** that you have the **latest** version of Skyrim installed 
 
 This list is not built with any additional Creation Club content, only with the four defaults (Fishing, Saints and Seducers, Survival Mode, Rare Curios). The list has also not been created around them, they were only recently added as a requirement for a Wabbajack list. These will be fully integrated soon! (Survival Mode and Saints and Seducers have been patched)
 
-As of v0.4006, the modlist requires ~292GB (108GB of Downloads/184GB of Mods) of hard drive space on top of the ~14GB Skyrim: Special Edition base files. Installing onto an SSD is not required, but **strongly recommended**. You are welcome and recommended to use a separate drive for the downloaded archives, saving some space on the SSD storing the actual installed mod list. Download and installation times vary based on your computer and internet speeds but expect the entire process to take a couple of hours.
+As of v0.9.1, the modlist requires ~300GB (~108GB of Downloads/~184GB of Mods) of hard drive space on top of the ~14GB Skyrim: Special Edition base files. Installing onto an SSD is not required, but **strongly recommended**. You are welcome and recommended to use a separate drive for the downloaded archives, saving some space on the SSD storing the actual installed mod list. Download and installation times vary based on your computer and internet speeds but expect the entire process to take a couple of hours.
 
 Support is **not** provided for adding to, changing, or removing mods from the modlist. If you’re uncertain of how to use xEdit at a minimum, making any changes at all is a great way to have a **Bad Time™**.
 
