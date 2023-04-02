@@ -1,12 +1,12 @@
 [Landing Page](https://github.com/zediious/tpfz-sprinkles/wiki)
 
-> ## Installing TPF - Zediious Sprinkles
+> ## Installing the Mod List
 
 - [System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
 - [Clean your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-Skyrim-Installation)
 - [Installing the Mod List](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 
-> ## Playing TPF- Zediious Sprinkles
+> ## Playing the Mod List
 
 - WIP
 
