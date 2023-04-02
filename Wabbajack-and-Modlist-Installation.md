@@ -18,7 +18,7 @@
 #### Without Nexus Premium
 5. Wabbajack will prompt you to click all the needed buttons to download the modlist. Be prepared for this to take a really long time, possibly more than one day. Also be aware that due to the amount of time required when installing this list manually, the list may update during the time it takes to install and you may need to start over if that happens. Put on some music or a TV show and make a day of it.
 
-Once complete, Wabbajack will say “Installation complete! You may exit the program.” If it does not, visit the Wabbajack Discord server for assistance. **Don’t forget to upload your log file!**  
+Once complete, Wabbajack will say “Installation complete! You may exit the program.” If it does not, visit our Discord server for assistance. **Don’t forget to upload your log file!**  
 
 If Wabbajack fails to download a particular mod, it means that the mod has likely been updated. This also means that an update to the mod list is imminent. Be patient and wait for the new release. **Do not ask other people to share older files as this is a violation of the Nexus ToS.**  
 
