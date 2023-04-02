@@ -10,7 +10,13 @@ Current version: 4/1/2023 v0.4006
 
 This list is geared around playing in 1st person, but does not require you to do so.
 
-Huge emphasis on large amount of custom weapons and armors in leveled lists
+Serio ENB
+Massively Overhauled/Modern Combat
+Various New and Reworked Mechanics
+New and Improved Quests, Locations, and Creatures,
+Complete Settlement Overhaul with every settlement covered,
+Custom Armor/Weapon leveled lists utilizing a very large amount of mod-added equipment
+
 
 ### Warnings/Disclaimers
 
