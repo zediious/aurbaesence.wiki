@@ -23,22 +23,7 @@ Support is **not** provided for adding to, changing, or removing mods from the m
 [Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
 [Discord](https://discord.gg/CvhTeavrcW)
 
-Screenshots and gameplay video can be found at our Discord with the link above.
-
-### System Specifications
-
-When running this mod list, my FPS is 60 in 99% of interior spaces, and can dip into ~40 in heavy outdoor areas. My specs are as follows. Please use this as a guideline to see if you are able to run this modlist. Anything better than the below specifications will have little to no performance issues with this list. 
-
-If you have worse specifications, you can manually disable ENB and many of the texture mods in the list. I plan to create a "Performance Edition" of the mod list that will contain next to zero taxing graphical modifications.
-
-- CPU: Intel i7-9700K Boost Clock to 4.7GHz
-- RAM: 32GB 3200MHz
-- GPU: NVIDIA GTX 980 4GB (yes, this list runs on 4GB VRAM. VRAM related crashes occur very rarely if at all.)
-- Monitor: Some AOC IPS Panel 1920x1080 @60HZ
-
-Skyrim is very heavy on processors. Generally, anything above 3GHz should be fine but I can’t guarantee it. I would also recommend 6GB of RAM, however as shown above it is possible to run this list with 4GB of VRAM. When doing so, you may be exposed to occasional VRAM related crashes during extremely heavy moments. In my experience, I am able to play 3+ hour long sessions on this list with no crashes, only very rarely do these crashes occur. While playing the game with 4GB VRAM, we are almost always dipping into our pagefile, runnning at 3.9/4GB of VRAM usage.
-
-Again, I HIGHLY recommend that you have 6GB of VRAM when running this list. It will make for a better time overall, but you absolutely can use less.  
+Screenshots and gameplay video can be found at our Discord with the link above.  
 
 ## Credits & Thanks
 - The Phoenix Flavor created by foreverphoenix
