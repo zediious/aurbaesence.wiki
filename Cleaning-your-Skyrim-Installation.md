@@ -18,4 +18,4 @@ As with any modlist, it is strongly recommended that you start with a clean, unm
 
 You should update your Skyrim to the latest version before installing. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version. In the next step, you will downgrade Skyrim to the needed version (temporary step).
 
-## [NEXT -> Downgrading Skyrim (Temporary Step)](https://github.com/zediious/tpfz-sprinkles/wiki/Downgrading-your-Skyrim-to-1.5.97-(Temporary-Step))
+## [NEXT -> Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
