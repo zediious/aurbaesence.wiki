@@ -11,3 +11,5 @@ As with any modlist, it is strongly recommended that you start with a clean, unm
 5. Launch Skyrim SE to create any INI or registry entries the game needs. Immediately exit after the launcher has successfully selected a graphics preset for your hardware. The INIs will be overwritten by the ones included in the Wabbajack installer.
 
 You should update your Skyrim to the latest version before installing. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version.
+
+## [NEXT -> Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
