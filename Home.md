@@ -11,10 +11,15 @@ Current version: 4/1/2023 v0.4006
 This list is geared around playing in 1st person, but does not require you to do so.
 
 Serio ENB
+
 Massively Overhauled/Modern Combat
+
 Various New and Reworked Mechanics
-New and Improved Quests, Locations, and Creatures,
-Complete Settlement Overhaul with every settlement covered,
+
+New and Improved Quests, Locations, and Creatures
+
+Complete Settlement Overhaul with every settlement covered
+
 Custom Armor/Weapon leveled lists utilizing a very large amount of mod-added equipment
 
 
