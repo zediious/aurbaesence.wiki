@@ -8,7 +8,7 @@
 ### G
 - Switch the shoulder the third-person camera hovers over.
 
-## Middle-Mouse Click
+### Middle-Mouse Click
 - Switch from 1st person to 3rd person and vice-versa.
 
 # iEquip
@@ -30,3 +30,17 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 ### K
 
 - Open the iEquip loadout customization menu.
+
+# Movement and Combat
+
+### L-ALT
+- Jump
+
+### L-SHIFT
+- Sprint
+
+### SPACE
+- Perform a step dodge
+
+### Double-tap SPACE
+- Perform a roll dodge
