@@ -5,3 +5,6 @@ These are mods that I want to add to this list, but cannot yet due to an unresol
 
 ## [Riften Extension - Southwoods District](https://www.nexusmods.com/skyrimspecialedition/mods/47074)
 - Problem with invisible runes in other places in the world.
+
+## [lilson's NPC Overhauls](https://www.nexusmods.com/skyrimspecialedition/users/133689153?tab=user+files)
+- Most of these look REALLY great and unique. I will likely be using this and possibly removing some of the existing NPC Overhauls to make way for this.
