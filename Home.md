@@ -8,7 +8,7 @@ Current version: 4/2/2023 v0.9
 
 *writing in progress, highlighting some points to expand upon* 
 
-This list is geared around playing in 1st person, but does not require you to do so.
+This list is geared around playing in 3rd person, but does not require you to do so.
 
 Serio ENB
 
