@@ -46,3 +46,5 @@ Screenshots and gameplay video can be found at our Discord with the link above.
 - The Phoenix Flavor created by foreverphoenix
 - ForgottenGlory and/or inire for their documentation, which was used a base for this.
 - All the mod authors for creating content to extend this game.
+
+## [NEXT -> System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
