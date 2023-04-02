@@ -9,6 +9,7 @@
 > ## Playing the Mod List
 
 - WIP
+- [NPC Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
 > ## Other Information
