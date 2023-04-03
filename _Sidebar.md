@@ -10,6 +10,7 @@
 > ## Playing the Mod List - WIP
 
 - [Total Combat Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Total-Combat-Overhaul)
+- [New Quests and Content](https://github.com/zediious/tpfz-sprinkles/wiki/New-Quests-and-Content)
 - [Complete Settlement Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Complete-Setttlement-Overhaul)
 - [Improved Non-Settlement Locations](https://github.com/zediious/tpfz-sprinkles/wiki/Improved-Non-Settlement-Locations)
 - [NPC Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Overhauls)
