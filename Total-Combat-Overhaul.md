@@ -81,8 +81,9 @@ This mod integrates VERY well with Shadow of Skyrim, giving you more reason to g
 ## Enemy Magelock - NPC Magic Casting Commitment
 
 ## New Creature Animations
-  - MCO Creatures
-  - New Creature Animation mod series
+
+### MCO Creatures
+### New Creature Animation mod series
 
 - Flinching
 
