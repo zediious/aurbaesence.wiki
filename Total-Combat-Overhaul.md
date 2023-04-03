@@ -18,6 +18,14 @@ Overall, this mod is probably one of the best mods ever made, and is a stable in
 
 ## [SmoothCam](https://www.nexusmods.com/skyrimspecialedition/mods/41252)
 
+"SmoothCam adds a frame-interpolated third-person camera to Skyrim Special Edition, with well over a hundred different user configurable options and a preset system to let you easily swap between completely different camera setups."
+
+SmoothCam completely overhauls the way the third-person camera in Skyrim works. Upon loading into the game, you will immediately notice that the camera now feels less attached to your character, and is "lazily" following the player and your camera movements. This improves the entire game experience most certainly, but these changes improve combat in third-person immensely.
+
+The mod is completely configurable, with the ability to create and load other user's presets. The mod list comes pre-loaded with my own custom preset, but you can choose between additional presets that were added to the list, or create your own!
+
+This mod, in combination with True Directional Movement, bring the movement and camera in third-person up to modern standards and beyond.
+
 ## MCO - Modern Combat Overhaul + Animation Packs
 
 ## Dodge
