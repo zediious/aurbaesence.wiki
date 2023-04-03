@@ -11,6 +11,10 @@ Modifying the NPC Overhauls in this mod list IS possible, but requires an extens
 
 - Kalilies NPCs
 
+- The Men of Winter
+
+- Eulogy NPCs
+
 - BeastHHBB - Replacer for Argonians
 
 - Project ja-Kha-Jay - Replacer for Khajiit
