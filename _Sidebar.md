@@ -5,6 +5,7 @@
 - [System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
 - [Clean your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-Skyrim-Installation)
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
+- [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
 > ## Playing the Mod List
 
