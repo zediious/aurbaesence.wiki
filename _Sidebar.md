@@ -17,6 +17,7 @@
 - [Improved Vanilla Quests](https://github.com/zediious/tpfz-sprinkles/wiki/Improved-Vanilla-Quests)
 - [Complete Settlement Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Complete-Setttlement-Overhaul)
 - [Improved Non-Settlement Locations](https://github.com/zediious/tpfz-sprinkles/wiki/Improved-Non-Settlement-Locations)
+- [NPC Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Improvements)
 - [NPC Appearance Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Appearance-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
