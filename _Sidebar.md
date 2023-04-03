@@ -19,7 +19,7 @@
 - [Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
 - [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
 
-> ## Other Links
+> ## Misc Links
 
 - [Discord](https://discord.gg/CvhTeavrcW)
 - [Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
