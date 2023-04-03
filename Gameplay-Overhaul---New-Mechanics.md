@@ -8,4 +8,6 @@ This section will contain a lot of mods at first, and I will slowly separate the
 
 - SimonMagus overhauls
 
+- Open World Loot
+
 ...
