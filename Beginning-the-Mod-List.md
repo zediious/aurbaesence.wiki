@@ -1,1 +1,1 @@
-This page was mistakenly left in the Wabbajack compiler settings. Start here instead https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation
+old page. Go here https://github.com/zediious/tpfz-sprinkles/wiki
