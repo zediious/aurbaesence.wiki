@@ -1,5 +1,3 @@
-## Post-Mod List Install
-
 ### Launching Mod Organizer 2
 1. Navigate to C:\tpfzs (or wherever you installed the mod list) and open ModOrganizer.exe.
 
