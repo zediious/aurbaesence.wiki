@@ -48,39 +48,39 @@ This mod integrates VERY well with Shadow of Skyrim, giving you more reason to g
 
 ## Wildcat - Combat of Skyrim
 
-- Valhalla Combat
+## Valhalla Combat
 
-- Spellsiphon
+## Spellsiphon
 
-- Simple Weapon Swing Parry
+## Simple Weapon Swing Parry
 
-- Dual Wield Parrying SKSE
+## Dual Wield Parrying SKSE
 
-- Ghost Mechanics and Shaders Restored
+## Ghost Mechanics and Shaders Restored
 
-- Better Power Attack Direction Control
+## Better Power Attack Direction Control
 
-- Precision / Precision Creatures
+## Precision / Precision Creatures
 
-- For Honor Power Attack
+## For Honor Power Attack
 
-- Vanguard - Bash Behaviors Overhaul
+## Vanguard - Bash Behaviors Overhaul
 
-- POISE - Stagger Overhaul / Poisebreaker Addon
+## POISE - Stagger Overhaul / Poisebreaker Addon
 
-- Stagger Direction Fix
+## Stagger Direction Fix
 
-- Elden Counter
+## Elden Counter
 
-- zxlice's Backstab and Parry
+## zxlice's Backstab and Parry
 
-- zxlice's Ultimate Potion Animation
+## zxlice's Ultimate Potion Animation
 
-- SCAR - Skyrim Combos AI Revolution
+## SCAR - Skyrim Combos AI Revolution
 
-- Enemy Magelock - NPC Magic Casting Commitment
+## Enemy Magelock - NPC Magic Casting Commitment
 
-- New Creature Animations
+## New Creature Animations
   - MCO Creatures
   - New Creature Animation mod series
 
