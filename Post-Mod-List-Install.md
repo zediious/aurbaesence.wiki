@@ -42,5 +42,3 @@ You are welcome to change the other MCM configurations as you wish, especially h
 - Wabbajack supports updating/upgrading over an existing installation, but it will automatically delete any files that aren’t used for the modlist installation. This means if you have changed the modlist in any way, Wabbajack will delete those changes and **may even delete your saves.** Keep backups of any changes you do make (as ill-advised as making changes may be).
 
 - **NEVER** save right after a loading screen. Wait 30 seconds before saving to let scripts finish executing.
-
-## [NEXT -> [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
