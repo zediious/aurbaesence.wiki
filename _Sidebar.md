@@ -12,14 +12,14 @@
 - [NPC Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
-> ## Other Information
+> ## Mod List Information
 
 - [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
 - [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
 - [Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
 - [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
 
-> ## Links
+> ## Other Links
 
 - [Discord](https://discord.gg/CvhTeavrcW)
 - [Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
