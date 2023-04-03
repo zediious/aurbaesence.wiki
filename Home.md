@@ -2,7 +2,7 @@ This wiki page is a largely a copy and paste from Living Skyrim's README, used a
 
 # The Phoenix Flavor - Zediious Sprinkles
 
-Current version: 4/2/2023 v0.9
+Current version: 4/2/2023 v0.9.1.1
 
 ## Preface
 
