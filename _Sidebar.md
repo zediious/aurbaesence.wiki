@@ -11,6 +11,7 @@
 
 - [Total Combat Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Total-Combat-Overhaul)
 - [Complete Settlement Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Complete-Setttlement-Overhaul)
+- [Improved Non-Settlement Locations](https://github.com/zediious/tpfz-sprinkles/wiki/Improved-Non-Settlement-Locations)
 - [NPC Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
