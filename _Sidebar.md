@@ -7,9 +7,8 @@
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 - [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
-> ## Playing the Mod List
+> ## Playing the Mod List - WIP Section
 
-- WIP
 - [NPC Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
