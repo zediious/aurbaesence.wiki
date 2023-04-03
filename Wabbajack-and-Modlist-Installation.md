@@ -28,4 +28,6 @@
 
 Once complete, Wabbajack will say “Installation complete! You may exit the program.” If it does not, visit our Discord server for assistance. **Don’t forget to upload your log file!**  
 
-If Wabbajack fails to download a particular mod, it means that the mod has likely been updated. This also means that an update to the mod list is imminent. Be patient and wait for the new release. **Do not ask other people to share older files as this is a violation of the Nexus ToS.**  
+If Wabbajack fails to download a particular mod, it means that the mod has likely been updated. This also means that an update to the mod list is imminent. Be patient and wait for the new release. **Do not ask other people to share older files as this is a violation of the Nexus ToS.** 
+
+## [NEXT -> Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install) 
