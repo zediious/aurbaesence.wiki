@@ -2,8 +2,18 @@ This is an extremely subjective set of mods. Everyone has very different opinion
 
 Modifying the NPC Overhauls in this mod list IS possible, but requires an extensive knowledge of xEdit to undo the patchwork that has been done for this mod list. Therefore, I do NOT recommend you do so.
 
-# Pandorable's NPC Overhauls
-
-We are using the full suite of Pandorable's NPC overhauls
-
 *being written*
+
+- Pandorable's Overhauls
+  - All of them
+
+- Fresh Faces
+
+- Kalilies NPCs
+
+- BeastHHBB - Replacer for Argonians
+
+- Project ja-Kha-Jay - Replacer for Khajiit
+
+- High Poly Head can be mentioned here
+
