@@ -85,6 +85,6 @@ This mod integrates VERY well with Shadow of Skyrim, giving you more reason to g
 ### MCO Creatures
 ### New Creature Animation mod series
 
-- Flinching
+## Flinching
 
-- Comprehensive First Person Animation Overhaul
+## Comprehensive First Person Animation Overhaul
