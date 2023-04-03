@@ -40,7 +40,9 @@ This mod, in combination with True Directional Movement, bring the movement and 
 
 ## Dodge
 
-## No Saving in Combat
+## [No Saving in Combat](https://www.nexusmods.com/skyrimspecialedition/mods/29914)
+
+This mod is very simple. It prevents you from saving manually or with F5 while you are in a combat state. I have added this mod to this list mostly to curb my save-scumming behaviors. I believe that if you suffer from save-scumming as well, this mod can help you to. You can safely disable this mod BEFORE starting a playthrough, but it is NOT advisable to remove it during a playthrough. Do so at your own risk!
 
 ## Wildcat - Combat of Skyrim
 
