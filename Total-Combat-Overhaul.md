@@ -18,13 +18,13 @@ Overall, this mod is probably one of the best mods ever made, and is a stable in
 
 ## [SmoothCam](https://www.nexusmods.com/skyrimspecialedition/mods/41252)
 
-- MCO - Modern Combat Overhaul + Animation Packs
+## MCO - Modern Combat Overhaul + Animation Packs
 
-- Dodge
+## Dodge
 
-- No Saving in Combat
+## No Saving in Combat
 
-- Wildcat - Combat of Skyrim
+## Wildcat - Combat of Skyrim
 
 - Valhalla Combat
 
