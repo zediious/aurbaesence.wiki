@@ -17,3 +17,9 @@
 - [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
 - [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
 - [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
+
+> ## Links
+
+- [Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
+- [Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
+- [Discord](https://discord.gg/CvhTeavrcW)
