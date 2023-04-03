@@ -9,6 +9,7 @@
 
 > ## Playing the Mod List - WIP
 
+- [Graphical Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/Graphical-Improvements)
 - [Total Combat Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Total-Combat-Overhaul)
 - [Gameplay Overhauls / New Mechanics](https://github.com/zediious/tpfz-sprinkles/wiki/Gameplay-Overhaul---New-Mechanics)
 - [New Quests and Content](https://github.com/zediious/tpfz-sprinkles/wiki/New-Quests-and-Content)
