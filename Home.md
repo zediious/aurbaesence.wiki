@@ -23,7 +23,7 @@ Complete Settlement Overhaul with every settlement covered
 Custom Armor/Weapon leveled lists utilizing a very large amount of mod-added equipment
 
 
-### Warnings/Disclaimers
+## Warnings/Disclaimers
 
 Wabbajack no longer requires that you have Nexus Premium to install the modlist, however, having Nexus Premium will cut your install time to a fraction of what it would be instead of downloading each mod individually (and save you a thousand clicks or so).
 
