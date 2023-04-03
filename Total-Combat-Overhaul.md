@@ -1,10 +1,22 @@
 Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-Key mods;
+## [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
 
-- True Directional Movement
+"Overhauls the third person gameplay similarly to modern action RPGs, entirely through SKSE. Move and attack in any direction. Includes a custom target lock component and an animated target reticle widget, target headtracking, projectile aim support during target lock, mount support and more!"
 
-- SmoothCam
+This mod brings an entirely new level of play to the Third-Person experience. You are able to move and attack in any direction at any time, whether you have your weapon out or not. This allows you to be very tactical with your positioning, executing attacks from angles that would not have been possible in vanilla Skyrim.
+
+TDM introduces a Target-Lock feature that is built to work perfectly with the above moment systems. With a simple hotkey, you can lock on to the enemy nearest to the center of your screen. Your movement will then be centered around that enemy, similar to when locking onto an enemy in Souls games. This can allow you to perform very fun and effective maneuvers involving sprinting around your opponent, with your camera and character automatically flipping back around to face the enemy. It can take some time getting used to fighting this way, but the experience is MUCH more enjoyable.
+
+TDM also overhauls the experience on Horseback, improving the directional movement and camera significantly. Mounted archery has also been made much easier to use, especially in combination with the above Target-Lock feature.
+
+The mod also allows you to swim up and down with the L-ALT and L-CTRL keys respectively, without having to look up or down. These actions also come with unique animations for swimming up/down, and improve the swimming experience considerably.
+
+Another feature of the mod is the Player Headtracking feature. Your character will automatically look in the direction you are facing with your camera (provided you're not looking behind your character, unless you're an owl?). If you are locked on to an NPC, your character will look at them instead. Nothing boosts the connection to your character more than seeing them look exactly where you are looking.
+
+Overall, this mod is probably one of the best mods ever made, and is a stable in any list intent on making third-person gameplay a blast.
+
+## [SmoothCam](https://www.nexusmods.com/skyrimspecialedition/mods/41252)
 
 - MCO - Modern Combat Overhaul + Animation Packs
 
