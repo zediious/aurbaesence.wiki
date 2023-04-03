@@ -65,7 +65,3 @@ Outlining thoughts for later. Each mod will be expanded upon greatly.
 - Missives
 
 - Sidequests in Skyrim
-
-- 
-
-- 
