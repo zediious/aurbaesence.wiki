@@ -16,6 +16,8 @@ Key mods;
 
 - Valhalla Combat
 
+- Spellsiphon
+
 - Simple Weapon Swing Parry
 
 - Dual Wield Parrying SKSE
