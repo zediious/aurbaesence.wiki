@@ -1,4 +1,6 @@
-Outlining thoughts for later. Each mod will be expanded upon greatly.
+*Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!*
+
+TPF- Zediious Sprinkles has a heavy focus on improving the third-person combat experience. Over the past few years, there has been an emergence of a large amount of game-changing mods in the combat/animations scene. Below you will find the notable mods that overhaul combat in this list. Some of these are regarding animations, but only for combat-based animations.
 
 ## [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
 
