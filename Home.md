@@ -35,13 +35,6 @@ As of v0.9.1, the modlist requires ~300GB (~108GB of Downloads/~184GB of Mods) o
 
 Support is **not** provided for adding to, changing, or removing mods from the modlist. If you’re uncertain of how to use xEdit at a minimum, making any changes at all is a great way to have a **Bad Time™**.
 
-### Links
-[Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
-[Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
-[Discord](https://discord.gg/CvhTeavrcW)
-
-Screenshots and gameplay video can be found at our Discord with the link above.  
-
 ## Credits & Thanks
 - The Phoenix Flavor created by foreverphoenix
 - ForgottenGlory and/or inire for their documentation, which was used a base for this.
