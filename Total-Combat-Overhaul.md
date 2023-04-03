@@ -26,7 +26,17 @@ The mod is completely configurable, with the ability to create and load other us
 
 This mod, in combination with True Directional Movement, bring the movement and camera in third-person up to modern standards and beyond.
 
-## MCO - Modern Combat Overhaul + Animation Packs
+## MCO - Modern Combat Overhaul
+
+### Elden Rim Moveset Collection
+
+### Edgemaster Animations
+
+### Basic Spear Animation
+
+### Mixed Scythe
+
+### Rapier Moveset
 
 ## Dodge
 
