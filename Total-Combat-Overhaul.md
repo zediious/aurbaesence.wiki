@@ -36,7 +36,7 @@ Key mods;
 
 - Elden Counter
 
-- zxlice's Backstaf and Parry
+- zxlice's Backstab and Parry
 
 - zxlice's Ultimate Potion Animation
 
