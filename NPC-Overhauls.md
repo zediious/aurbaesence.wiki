@@ -5,7 +5,9 @@ Modifying the NPC Overhauls in this mod list IS possible, but requires an extens
 *being written*
 
 - Pandorable's Overhauls
-  - All of them
+  - Base
+  - Males 1/2
+  - Dawnguard / Dragonborn
 
 - Fresh Faces
 
@@ -13,7 +15,7 @@ Modifying the NPC Overhauls in this mod list IS possible, but requires an extens
 
 - The Men of Winter
 
-- Eulogy NPCs
+- EulogySC Males
 
 - BeastHHBB - Replacer for Argonians
 
