@@ -56,7 +56,7 @@ This mod adds rapier combat animations for MCO. They are overriding Edgemaster, 
 
 This mod adds scythe combat animations for MCO. Some of our weapon mods add scythes, and they will utilize this animation.
 
-## Dodge
+## [Dodge - MCO](https://www.skyrim-guild.com/mods/dodge)
 
 ## [No Saving in Combat](https://www.nexusmods.com/skyrimspecialedition/mods/29914)
 
