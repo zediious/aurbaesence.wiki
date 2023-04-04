@@ -1,6 +1,6 @@
 > Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!
 
-This list is based on the graphical improvements brought by The Phoenix Flavor. Below are some mods that have been added to enhance the graphics/visual effects.
+The graphics and visual improvements in this list are based on the improvements brought by The Phoenix Flavor. Below are some mods that have been added to further enhance the graphics and visual effects.
 
 I will need to cross-reference with the original TPF list to find what I've actually added over time. Will be updated more!
 
