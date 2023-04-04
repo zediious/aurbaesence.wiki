@@ -2,7 +2,7 @@
 
 Current version: 4/2/2023 v0.9.1.1
 
-## Preface
+## Preamble
 
 > *writing in progress, highlighting some points to expand upon* 
 
