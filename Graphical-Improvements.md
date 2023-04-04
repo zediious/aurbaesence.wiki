@@ -1,4 +1,4 @@
-Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!
+> Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!
 
 This list is based on the graphical improvements brought by The Phoenix Flavor. Below are some mods that have been added to enhance the graphics/visual effects.
 
