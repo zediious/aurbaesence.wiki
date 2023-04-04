@@ -31,6 +31,8 @@ This list is not built with any additional Creation Club content, only with the 
 
 As of v0.9.1.1, the modlist requires ~300GB (~108GB of Downloads/~184GB of Mods) of hard drive space on top of the ~14GB Skyrim: Special Edition base files. Installing onto an SSD is not required, but **strongly recommended**. You are welcome and recommended to use a separate drive for the downloaded archives, saving some space on the SSD storing the actual installed mod list. Download and installation times vary based on your computer and internet speeds but expect the entire process to take a couple of hours.
 
+Often, antivirus software can flag certain mod files as malicious. These will always be a false positive with this mod list. It is recommended that you set an exclusion within your antivirus for the directories you will be installing Wabbajack and this mod list. For instructions on doing so with Windows Defender, [you can click here](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
+
 Support is **not** provided for adding to, changing, or removing mods from the modlist. If you’re uncertain of how to use xEdit at a minimum, making any changes at all is a great way to have a **Bad Time™**.
 
 ## Credits & Thanks
