@@ -1,5 +1,3 @@
-This wiki page is a largely a copy and paste from Living Skyrim's README, used as a base. As this wiki page becomes more distinct, I will remove this notice.
-
 # The Phoenix Flavor - Zediious Sprinkles
 
 Current version: 4/2/2023 v0.9.1.1
