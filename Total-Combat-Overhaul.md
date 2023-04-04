@@ -28,17 +28,33 @@ The mod is completely configurable, with the ability to create and load other us
 
 This mod, in combination with True Directional Movement, bring the movement and camera in third-person up to modern standards and beyond.
 
-## MCO - Modern Combat Overhaul
+## [MCO - Modern Combat Overhaul](https://www.skyrim-guild.com/mods/attack)
 
-### Elden Rim Moveset Collection
+"Skyrim shares the same mechanics for 1st and 3rd person. It doesn’t translate well and created something you never see in modern games: the ice skating combat. You move freely during the attacks, like in a top-down 2D game. Conventional mods could only limit it by reducing the movement speed...(this mod implements) Chainable power attacks, animated charged attacks, animated transitions and non linear move-sets are all available in one mod for 0 performance cost due to its behavioral nature"
 
-### Edgemaster Animations
+MCO - Modern Combat Overhaul completely changes the third-person combat experience. As described by Distar, vanilla Skyrim's combat suffers from the "ice-skating issue", where it almost appears as though the player is ice skating while swinging their weapon around. MCO fixes this by implementing a system where animations have *movement data* associated with them. This means that animations can be made that will make the character takes steps when attacking, or any other number of locomotive actions. Through the use of a variety of animation packs covering every weapon type, including mod-added weapons, this mod completely transforms the feeling of third-person combat.
 
-### Basic Spear Animation
+Through the use of the other mods, which you will find further in this list, these animations are utilized by **enemies**! 
 
-### Mixed Scythe
+### [Elden Rim Moveset Collection](https://www.nexusmods.com/skyrimspecialedition/mods/72220)
 
-### Rapier Moveset
+An animation pack designed for MCO. This animation pack covers Fists, Swords, Daggers, War Axes, Maces, Greatswords, Battleaxes, and Warhammers. It also contains unique dual-wielding animations for Swords, Daggers, War Axes, and Maces. This animation pack serves as the base for our combat animations. Their style is based on (if not copied) from Elden Ring.
+
+### [Edgemaster Animations](https://www.nexusmods.com/skyrimspecialedition/mods/72256)
+
+Another MCO animation pack. This pack also covers similar weapons to Elden Rim Moveset Collection, but those are overriden. We are using this animation pack to fill in some of the missing weapons. These include Rapiers, Claws, Scimitars, Katanas, Spears, Pikes, Halberds and Quarterstaves. These weapon types are all added by our weapon mods, and they utilize the animations added by this mod.
+
+### [Basic Spear Animation](https://www.nexusmods.com/skyrimspecialedition/mods/74564)
+
+This mod adds spear combat animations for MCO. They are overriding Edgemaster, for the sake of a little variety in pole-arm animations. 
+
+### [Rapier Moveset](https://www.nexusmods.com/skyrimspecialedition/mods/78827)
+
+This mod adds rapier combat animations for MCO. They are overriding Edgemaster, for the sake of a little variety in pole-arm animations. (hmmm)
+
+### [Mixed Scythe](https://www.nexusmods.com/skyrimspecialedition/mods/76480)
+
+This mod adds scythe combat animations for MCO. Some of our weapon mods add scythes, and they will utilize this animation.
 
 ## Dodge
 
