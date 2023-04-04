@@ -1,4 +1,4 @@
-[Landing Page](https://github.com/zediious/tpfz-sprinkles/wiki)
+[Preamble / Warnings and Disclaimers](https://github.com/zediious/tpfz-sprinkles/wiki)
 
 > ## Installing the Mod List
 
