@@ -26,15 +26,31 @@ This mod causes lighting bolts and sheet lighting to strike during thunderstorms
 
 [Wonders of Weather](https://www.nexusmods.com/skyrimspecialedition/mods/13044) is a mod which implemented some simple weather effects. We are NOT using this mod, instead we are using three different mods that implement it's effects in safer and better-looking ways.
 
-### Splashes of Storms
+### [Splashes of Storms](https://www.nexusmods.com/skyrimspecialedition/mods/72115)
 
-### Rainbows
+This very simple mod/SKSE plugin adds splashes and ripples when raindrops hit surfaces. Splashes will only appear within the player's view, reducing FPS impact. The mod also disables the fake ripple texture/shader on water, and adds real displacement based rippled to water when raindrops land on it.
 
-### Shooting Stars
+### [Rainbows](https://www.nexusmods.com/skyrimspecialedition/mods/88161)
 
-## Enhanced Blood Textures
+*The mod list is currently running an old/unsupported version of this mod. It will be updated on nest release.
 
-### Sanguine - "Enhanced" Enhanced Blood Textures
+"This mod adds rainbows to the game...Rainbows appear if the weather changes from rainy to sunny within an hour between 7:00am and 10:30am or between 1:30pm and 5:00pm, with a default probability of 25%"
+
+### [Shooting Stars](https://www.nexusmods.com/skyrimspecialedition/mods/73090)
+
+"Shooting stars aka fragments of Aetherius appear in various sizes and fall from various positions in the sky at night (8:30pm to 6:00am). The general direction they fall in will change on a monthly basis. Meteor showers (shooting star frequency increased) are guaranteed to occur during certain nights of the year. The dates they occur on coincide with the actual meteor shower dates of Earth."
+
+This mod, as described above, adds shooting stars and meteor shower events to the game.
+
+## [Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/2357)
+
+"Bloodier combat with higher resolution, detailed decals. Additional features such as killmove animation spasms, low health blood trails, damage based blood spatters, blood pools, and green blood for spiders and oil for machines."
+
+This mod overhauls not only the textures of blood in the game, but also the way it spills onto the ground after you injure an enemy, or get injured yourself. Every time a hit occurs, blood will spill onto the ground. Overall, this mod is one piece of the cake that is enhancing the gore in this mod list.
+
+### [Sanguine - Enhanced Blood Retexture](https://www.nexusmods.com/skyrimspecialedition/mods/55282)
+
+This mod is a retexture of the blood textures from Enhanced Blood Textures, giving them a much more realistic tone that blends with surfaces it is splatted onto much better. Overall a massive improvement over the original textures.
 
 ## Dynamic Impacts - Slash Effects
 
