@@ -58,6 +58,10 @@ This mod adds scythe combat animations for MCO. Some of our weapon mods add scyt
 
 ## [Dodge - MCO](https://www.skyrim-guild.com/mods/dodge)
 
+This mod is arguably the smoothest and most well-integrated dodge mod that exists. It adds a step and roll dodge, which can be used by pressing space or double tapping space respectively. These dodges give you invincibility frames the moment they are used, for a very short time. This way, you can dodge most any attack with good timing. The default animations are the best in my opinion. Most of the animation packs I found had far too much of a recovery delay after dodging, making them almost unusable.
+
+The downside to this mod, is that it does NOT work in first person at all. Sorry first person players :(. If you know what you're doing, you can easily swap the mod out for something like TK Dodge, which does support first person but is arguably not as good of a dodging mod.
+
 ## [No Saving in Combat](https://www.nexusmods.com/skyrimspecialedition/mods/29914)
 
 This mod is very simple. It prevents you from saving manually or with F5 while you are in a combat state. I have added this mod to this list mostly to curb my save-scumming behaviors. I believe that if you suffer from save-scumming as well, this mod can help you to. You can safely disable this mod BEFORE starting a playthrough, but it is NOT advisable to remove it during a playthrough. Do so at your own risk!
