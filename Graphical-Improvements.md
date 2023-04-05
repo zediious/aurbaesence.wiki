@@ -52,9 +52,17 @@ This mod overhauls not only the textures of blood in the game, but also the way 
 
 This mod is a retexture of the blood textures from Enhanced Blood Textures, giving them a much more realistic tone that blends with surfaces it is splatted onto much better. Overall a massive improvement over the original textures.
 
-## Dynamic Impacts - Slash Effects
+## [Dynamic Impacts - Slash Effects](https://www.nexusmods.com/skyrimspecialedition/mods/86071)
 
-## Maximum Carnage
+"This mod modifies the Impact Data Set of the vanilla Skyrim game and adds new impact particle effects...Impacts now have unique particles for each skin type: Flesh, Metal Armor(Dwarven), and Bone."
+
+Dynamic Impacts overhauls the effects that occur when you strike an enemy or object with a weapon. In doing so, you are not only given a very nice visual effect that changes depending on what you hit, it also acts as a hitmarker for enemies.
+
+## [Maximum Carnage](https://www.nexusmods.com/skyrimspecialedition/mods/43494)
+
+"Maximum Carnage is a gore mod made for those who want a more bloody and gory Skyrim"
+
+This mod adds a wide array of gore effects that can take place upon killing an enemy with a power ataack. These can range from smashing their head into multiple tiny pieces that go flying everywhere (eyeballs included!), chopping off a Troll's arm, to spilling a bandit's guts on the ground. This mod does NOT hold back in any regard. Humanoid NPCs are supported among a very wide variety of other creatures in the game. This mod only adds carnage upon killing with melee weapons. The next mod, covers what happens upon magical death.
 
 ## Frozen Electrocuted Combustion
 
