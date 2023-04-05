@@ -1,8 +1,6 @@
-> Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!
+> There may be some more mods I need to add here. I will need to cross-reference with the original TPF list to find what I've actually added over time.
 
 The graphics and visual improvements in this list are based on the improvements brought by The Phoenix Flavor. Below are some mods that have been added to further enhance the graphics and visual effects.
-
-I will need to cross-reference with the original TPF list to find what I've actually added over time. Will be updated more!
 
 ## [Enhanced Volumetric Lighting and Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/63725)
 
@@ -64,14 +62,36 @@ Dynamic Impacts overhauls the effects that occur when you strike an enemy or obj
 
 This mod adds a wide array of gore effects that can take place upon killing an enemy with a power ataack. These can range from smashing their head into multiple tiny pieces that go flying everywhere (eyeballs included!), chopping off a Troll's arm, to spilling a bandit's guts on the ground. This mod does NOT hold back in any regard. Humanoid NPCs are supported among a very wide variety of other creatures in the game. This mod only adds carnage upon killing with melee weapons. The next mod, covers what happens upon magical death.
 
-## Frozen Electrocuted Combustion
+## [Frozen Electrocuted Combustion](https://www.nexusmods.com/skyrimspecialedition/mods/3532)
 
-## Dirt and Blood - Dynamic Visual Effects
+"Applies visual effects to NPCs and the player, when killed by magic status effects...air, dragons, drain, fire, frost, fear, lightning, poison, soul trap, steam and sun damage."
 
-## Footprints / SPID
+Similar to Maximum Carnage, this mod adds a variety of effects to NPCs when they are killed, except this one adds effects for those killed by magical effects. These are extremely high quality and leave behind a corpse that leaves no stone unturned when it comes to *how* they met their demise.
 
-## ENB Lights for Effect Shaders
+## [Dirt and Blood - Dynamic Visual Effects](https://www.nexusmods.com/skyrimspecialedition/mods/38886)
 
-### Many other ENB light mods
+"Your character will accumulate dirt and blood dynamically, which you can clean by swimming, standing in the rain or taking a bath. The effects are mostly visual only and do not affect gameplay (to a large degree). NPCs will also get bloody as a result of battles."
 
-## Skyrim - A Mountainous Experience
+This lightweight mod adds visual effects for blood and dirt. Dirt will slowly accumulate on your body over time, and blood will accumulate as you battle enemies. You can use a Bathing power to bathe in any body of water (most Inns will have a tub you can use), or you can just swim around/run in the rain the get some of it off. You will incur a small speech debuff if you remain bloody/dirty.
+
+## [Footprints](https://www.nexusmods.com/skyrimspecialedition/mods/3808)
+
+"Adds footprints to the player, NPCs, and creatures. With particle FX! Currently for snow and ash."
+
+This mod adds footprints that will be placed on snow or ash when you or an NPC walks over those surfaces. Horses and other animals will also leave behind tracks. Big immersion booster!
+
+### [SPID for Footprints](https://www.nexusmods.com/skyrimspecialedition/mods/54924)
+
+This addon to Footprints utilizes Spell Perk Item Distributor to distribute the spell that Footprints uses to place footprints. This is markedly more efficient than the cloak spells used by Footprints.
+
+## [ENB Lights for Effect Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/56362)
+
+"SKSE plugin that adds enb lights to (most)all particle based effect shaders. Supports effect shaders from all mods, no patches or conflict resolving needed."
+
+This mod adds light-emitting ENB visual upgrades to any effect shaders in the game. This allows things such as spells is in your hand to illuminate your surroundings. This mod is also used alongside a very wide variety of mods that adds similar ENB light to other things that would not have gotten them under this mod. Overall, these mods add a very large immersion boost to the game, allowing most things that should emit to light to do so.
+
+## [Skyrim - A Mountainous Experience](https://www.nexusmods.com/skyrimspecialedition/mods/43866)
+
+"Improves and fixes many of the issues found in the mountain meshes around Skyrim...used alongside Majestic Mountains"
+
+The Phoenix Flavor already includes [Magestic Mountains](https://www.nexusmods.com/skyrimspecialedition/mods/11052), which improves the mountains of Skyrim tremendously. This mod fixes and improves a wide variety of the mountain meshes to more seamlessly integrate with other mountain textures and the land around them.
