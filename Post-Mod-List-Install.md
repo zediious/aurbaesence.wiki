@@ -27,7 +27,7 @@ By default, MCM Recorder will run a custom preset that has been created for this
 
 **Shadow of Skyrim**
 
-MCM Recorder succesfully configured this mod most of the time, but ocasionally it does not (this is being looked into). Check if it was enabled by doing the following;
+MCM Recorder successfully configures this mod most of the time, but occasionally it does not (this is being looked into). Check if it was enabled by doing the following;
 
 1) Go to the *Shadow of Skyrim* MCM menu, open the general tab.
 2) Open a different tab
