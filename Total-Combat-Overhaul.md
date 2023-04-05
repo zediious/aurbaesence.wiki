@@ -84,9 +84,33 @@ Successful **light** attacks that hit an enemy no longer deplete your stamina, t
 
 ## Spellsiphon
 
-## Simple Weapon Swing Parry
+## [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579)
 
-## Dual Wield Parrying SKSE
+"Elden Ring has a lovely guard counter system. Pressing power attack key shortly after blocking an attack, you do a "guard counter" that deals additional damage. This mod brings its mechanic to Skyrim."
+
+As it was very simply put in the original description, this mod adds Elden Ring's guard counter mechanic to the game. This adds another layer of complexity to combat. increasing the options you have when dealing with enemies.
+
+## [zxlice's Backstab and Parry](https://www.nexusmods.com/skyrimspecialedition/mods/43436)
+
+"A SKSE plugin which allows player back stab and parry on human and draugr, skeleton, falmer etc., to make player have more choices in melee combat."
+
+This mod adds two new combat mechanics to the game. A Backstab and Timed Bashing mechanic.
+
+You can backstab an enemy by standing behind and close to an enemy, and using a light attack. This will initiate a backstab animation very similar to Souls games. This attack is not guaranteed to kill the one it is used on.
+
+The Timed Bash mechanic allows you to perform a "parry" very similar to a parry from Souls games. If an enemy is hit by a shield bash while attacking with a *light attack*, they will be placed into a state where you can initiate an executing animation, similar to the backstab animation start (but different. These new mechanics open up a variety of new play in combat.
+
+## [Simple Weapon Swing Parry](https://www.nexusmods.com/skyrimspecialedition/mods/74326)
+
+"Between a weapon swing's animation and hit frame, an attacker enters a blocking state, parrying any attacks against them."
+
+This simple mod allows you to "parry" attacks, by attacking into an attack. Basically, you and your enemies weapons will collide if you attack at the same time. This can serve to break up combat in tight situations, and can certainly be used offensively with a faster weapon.
+
+## [Dual Wield Parrying SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/85505)
+
+"Lets the player parry/block with a new key, even if they're holding a second weapon (or a spell or a staff) in their left hand."
+
+Because of the combat setup we are using, we need a way to block without our right-mouse click. This mod allows you to block with any arbitrary keybind, even in times when you could not in vanilla.
 
 ## Ghost Mechanics and Shaders Restored
 
@@ -101,10 +125,6 @@ Successful **light** attacks that hit an enemy no longer deplete your stamina, t
 ## POISE - Stagger Overhaul / Poisebreaker Addon
 
 ## Stagger Direction Fix
-
-## Elden Counter
-
-## zxlice's Backstab and Parry
 
 ## zxlice's Ultimate Potion Animation
 
