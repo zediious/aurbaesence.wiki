@@ -64,9 +64,23 @@ This mod is very simple. It prevents you from saving manually or with F5 while y
 
 This mod integrates VERY well with Shadow of Skyrim, giving you more reason to go along with the scenarios you encounter upon death rather than just reloading a save -_-
 
-## Wildcat - Combat of Skyrim
+## [Wildcat - Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1368)
 
-## Valhalla Combat
+"Wildcat is a streamlined, yet full featured combat overhaul. It makes combat more dangerous and visceral by increasing lethality, adding injuries and context sensitive stagger and making combat AI more responsive and aggressive."
+
+Wildcat has been a staple combat mod in load orders everywhere for some time now. Even with the tidal wave of new combat mods, it still has features that we can utilize in this list. Injuries can be applied to you or enemies when you take a hit, giving you a small debuff that pertains to the injured body part until you have reached full health. Wildcat also improves the enemy AI through combat styles and game settings. 
+
+Wildcat also significantly increases the damage output of both you and your enemies. Combat can end in seconds for both sides! We are also utilizing some extra features such as Attacks of Opportunity, boosting damage if you strike while an enemy is attacking. Features such as Timed Block and stamina consumption on normal attack are disabled, in favor of the features implemented by the next mod on our list. 
+
+## [Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741)
+
+"Script-free timed blocking, projectile parrying, stun and execution, and non-intrusive stamina management to push Skyrim's combat to modern standards."
+
+Valhalla Combat is a newer combat overhaul, that is focused on bringing some modern Action-RPG combat concepts to Skyrim. We are utilizing the Timed Blocking and Stamina modifications from this mod instead of Wildcat. You will completely change the way you manage your stamina with this mod. If you run out of stamina, you will enter an *exhausted* state, where you deal half as much damage. This state will end once you have fully regenerated your stamina.
+
+Blocking has also been overhauled, using the same mechanics from the mod author's original blocking mod, [Shield of Stamina](https://www.nexusmods.com/skyrimspecialedition/mods/62137). Blocking will now use your stamina instead of health, as long as you have enough stamina to tank all the damage. This incentivizes you to use a shield much more than vanilla, where you cannot block all damage even at 100 block will all perks.
+
+Successful **light** attacks that hit an enemy no longer deplete your stamina, they *regenerate* it, incentivizing you to perform long combo chains using our new combat framework, MCO. Power attacks will till deplete your stamina, and missed light attacks will also do so. Your stamina will regenerate 5x faster by default, helping you maintain a healthy combat state.
 
 ## Spellsiphon
 
