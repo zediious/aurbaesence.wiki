@@ -94,4 +94,4 @@ This mod adds light-emitting ENB visual upgrades to any effect shaders in the ga
 
 "Improves and fixes many of the issues found in the mountain meshes around Skyrim...used alongside Majestic Mountains"
 
-The Phoenix Flavor already includes [Magestic Mountains](https://www.nexusmods.com/skyrimspecialedition/mods/11052), which improves the mountains of Skyrim tremendously. This mod fixes and improves a wide variety of the mountain meshes to more seamlessly integrate with other mountain textures and the land around them.
+The Phoenix Flavor already includes [Majestic Mountains](https://www.nexusmods.com/skyrimspecialedition/mods/11052), which improves the mountains of Skyrim tremendously. This mod fixes and improves a wide variety of the mountain meshes to more seamlessly integrate with other mountain textures and the land around them.
