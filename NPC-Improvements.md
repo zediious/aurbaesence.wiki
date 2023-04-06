@@ -1,49 +1,49 @@
 Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-- Nether's Follower Framework
+## Nether's Follower Framework
 
-- Follower Commentary Overhaul
+## Follower Commentary Overhaul
 
-- Run for Your Lives
+## Run for Your Lives
 
-- AI Overhaul
+## AI Overhaul
 
-- NPCs Wear Amulets of Mara / Immersive Rejections
+## NPCs Wear Amulets of Mara / Immersive Rejections
 
-- Simple Offence Suppression +addons
+## Simple Offence Suppression +addons
 
-- Simply Knock
+## Simply Knock
 
-- Tavern AI Fix
+## Tavern AI Fix
 
-- More to Say
+## More to Say
 
-- Guard Dialogue Overhaul
+## Guard Dialogue Overhaul
 
-- Suspicious City Guards
+## Suspicious City Guards
 
-- Jayserpa Dialogue Overhauls
-  - Civil War Lines Expansion
-  - Bandit Lines Expansion
-  - Forsworn and Thalmor Lines Expansion
-  - Vampire Lines Expansion
+## Jayserpa Dialogue Overhauls
+### Civil War Lines Expansion
+### Bandit Lines Expansion
+### Forsworn and Thalmor Lines Expansion
+### Vampire Lines Expansion
 
-- Misc Dialogue Edits
+## Misc Dialogue Edits
 
-- Misc Dialogue Options
+## Misc Dialogue Options
 
-- Hunters Dialogue Edit / Hunters not Bandits / Thugs not Assassins
+## Hunters Dialogue Edit / Hunters not Bandits / Thugs not Assassins
 
-- NPCs React to Necromancy
+## NPCs React to Necromancy
 
-- Immersive Khajiit Caravan Mules
+## Immersive Khajiit Caravan Mules
 
-- M'aiq The Liar Modders Edition
+## M'aiq The Liar Modders Edition
 
-- Inconsequential NPCs (maybe belongs in new content?)
+## Inconsequential NPCs (maybe belongs in new content?)
 
-- Immersive College NPCs
+## Immersive College NPCs
 
-- Appropriately Attired Housecarls (shameless plug)
+## Appropriately Attired Housecarls (shameless plug)
 
-- Immersive Patrols Lite / Simplified
+## Immersive Patrols Lite / Simplified
