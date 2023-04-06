@@ -1,41 +1,41 @@
 Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-- Obscure's College of Winterhold / Bibliophile's Arcaneum
+## Obscure's College of Winterhold / Bibliophile's Arcaneum
 
-- Opulent Thieves Guild
+## Opulent Thieves Guild
 
-- ClefJ's Fort Dawnguard
+## ClefJ's Fort Dawnguard
 
-- JK's Overhauls
+## JK's Overhauls
 
-- Lawbringer
-  - Halted Stream Mine addon
-  - Tactical Valtheim Addon
-  - Serenity - Silent Moons Camp Addon
-  - Robber's Gorge Addon
-  - Skybound Underhang camp
-  - Wyrmstooth Addon
+## Lawbringer
+### Halted Stream Mine addon
+### Tactical Valtheim Addon
+### Serenity - Silent Moons Camp Addon
+### Robber's Gorge Addon
+### Skybound Underhang camp
+### Wyrmstooth Addon
 
-- Stendarr Rising - Hall of the Vigilant Rebuild
+## Stendarr Rising - Hall of the Vigilant Rebuild
 
-- Whiterun Watchtower Doesn't Start Broken
+## Whiterun Watchtower Doesn't Start Broken
 
-- Simple Player Home Improvements
+## Simple Player Home Improvements
 
-- Store Entrance Doorbells
+## Store Entrance Doorbells
 
-- Ryn's Karthspire
+## Ryn's Karthspire
 
-- Ryn's Lund's Hut
+## Ryn's Lund's Hut
 
-- Environs - The Greenwood Shack
+## Environs - The Greenwood Shack
 
-- Dungeons - Revisited
+## Dungeons - Revisited
 
-- Dark Anchors ruins and Dolmens
+## Dark Anchors ruins and Dolmens
 
-- Oblivion Gates
+## Oblivion Gates
 
-- Northern Marsh Bridges
+## Northern Marsh Bridges
 
-- Man those Borders Reborn
+## Man those Borders Reborn
