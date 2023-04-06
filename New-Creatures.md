@@ -1,59 +1,60 @@
 Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-- Mihail Monsters and Animals
-  - Dwarven Automatons
-    - Colossus
-    - Magetta
-    - Driller
-    - Power Suits
-    - Threshers
-    - Defenders
-  - Crows
-  - Bone Hawk
-  - Dugongs and Manatees
-  - Soul Trees
-  - Gargoyles
-  - Bone Colossus
-  - Ice Titans
-  - Leshens
-  - Crystal Golems
-  - Iron Golems
-  - War Revenants
-  - Gravelords
-  - Mourning Souls
-  - Ettins
-  - Minotaurs
-  - Water Hags
-  - Harpies
-  - Hungers
-  - Foglings
-  - Grey Children
-  - Flesh Atronachs
-  - Shambles
-  - Undead Snow Elves
+## Mihail Monsters and Animals
 
-- Cannibal Draugr on Solstheim
+### Dwarven Automatons
+  - Colossus
+  - Magetta
+  - Driller
+  - Power Suits
+  - Threshers
+  - Defenders
+### Crows
+### Bone Hawk
+### Dugongs and Manatees
+### Soul Trees
+### Gargoyles
+### Bone Colossus
+### Ice Titans
+### Leshens
+### Crystal Golems
+### Iron Golems
+### War Revenants
+### Gravelords
+### Mourning Souls
+### Ettins
+### Minotaurs
+### Water Hags
+### Harpies
+### Hungers
+### Foglings
+### Grey Children
+### Flesh Atronachs
+### Shambles
+### Undead Snow Elves
 
-- Forsworn Gravesingers / Skinchangers
+## Cannibal Draugr on Solstheim
 
-- GRAHL - The Ice Troll
+## Forsworn Gravesingers / Skinchangers
 
-- The Blood Horker
+## GRAHL - The Ice Troll
 
-- Bogmort - Mud Monsters of Morthal Swamp
+## The Blood Horker
 
-- Daedric Beasts - Wendigos and Howlers
+## Bogmort - Mud Monsters of Morthal Swamp
 
-- Morrowind Creatures
+## Daedric Beasts - Wendigos and Howlers
 
-- Flesh Colossus
+## Morrowind Creatures
 
-- Wraits
+## Flesh Colossus
 
-- Scamps
+## Wraiths
 
-- Cernunnos
+## Scamps
 
-- Ogres
+## Cernunnos
 
-- Anglerfish
+## Ogres
+
+## Anglerfish
