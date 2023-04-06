@@ -1,67 +1,67 @@
 Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-- Alternate Perspective + Addons
+## Alternate Perspective + Addons
 
-- Interesting NPCs + fixes
+## Interesting NPCs + fixes
 
-- Immersive World Encounters
+## Immersive World Encounters
 
-- Beyond Skyrim - Bruma
+## Beyond Skyrim - Bruma
 
-- Beyond Reach
+## Beyond Reach
 
-- VIGILANT + fixes
+## VIGILANT + fixes
 
-- GLENMORIL + fixes
+## GLENMORIL + fixes
 
-- UNSLAAD + fixes
+## UNSLAAD + fixes
 
-- Darkend
+## Darkend
 
-- The Wheels of Lull
+## The Wheels of Lull
 
-- Wyrmstooth
+## Wyrmstooth
 
-- Khajiit Will Follow
+## Khajiit Will Follow
 
-- Molag Bal's Inferno
+## Molag Bal's Inferno
 
-- Depths of the Reach
+## Depths of the Reach
 
-- G.R.I.M
+## G.R.I.M
 
-- Konahrik's Accoutrements
+## Konahrik's Accoutrements
 
-- Artifacts - Tournament of the Ten Bloods
+## Artifacts - Tournament of the Ten Bloods
 
-- The Tale of Tsatampra Xiros
+## The Tale of Tsatampra Xiros
 
-- Frozen in Time
+## Frozen in Time
 
-- Baba Yaga and the Labyrinth
+## Baba Yaga and the Labyrinth
 
-- Identity Crisis
+## Identity Crisis
 
-- Save the Dark Brotherhood
+## Save the Dark Brotherhood
 
-- Your Choices Matter - A Dark Brotherhood Expansion
+## Your Choices Matter - A Dark Brotherhood Expansion
 
-- Penitus Oculatus
+## Penitus Oculatus
 
-- Following Mercer
+## Following Mercer
 
-- The Grand Paladin
+## The Grand Paladin
 
-- The Warrior of Rivercrest
+## The Warrior of Rivercrest
 
-- The Fugitive of Natural Order
+## The Fugitive of Natural Order
 
-- Fortune's Tradehouse
+## Fortune's Tradehouse
 
-- Skybound Underhang Camp (will be listed here or in other section)
+## Skybound Underhang Camp (will be listed here or in other section)
 
-- Beyond Skyrim - Wares of Tamriel + wyrmstooth addon
+## Beyond Skyrim - Wares of Tamriel + wyrmstooth addon
 
-- Missives
+## Missives
 
-- Sidequests in Skyrim
+## Sidequests in Skyrim
