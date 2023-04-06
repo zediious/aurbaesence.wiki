@@ -86,8 +86,6 @@ Blocking has also been overhauled, using the same mechanics from the mod author'
 
 Successful **light** attacks that hit an enemy no longer deplete your stamina, they *regenerate* it, incentivizing you to perform long combo chains using our new combat framework, MCO. Power attacks will till deplete your stamina, and missed light attacks will also do so. Your stamina will regenerate 5x faster by default, helping you maintain a healthy combat state.
 
-## Spellsiphon
-
 ## [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579)
 
 "Elden Ring has a lovely guard counter system. Pressing power attack key shortly after blocking an attack, you do a "guard counter" that deals additional damage. This mod brings its mechanic to Skyrim."
@@ -116,17 +114,53 @@ This simple mod allows you to "parry" attacks, by attacking into an attack. Basi
 
 Because of the combat setup we are using, we need a way to block without our right-mouse click. This mod allows you to block with any arbitrary keybind, even in times when you could not in vanilla.
 
-## Ghost Mechanics and Shaders Restored
+## [Spellsiphon](https://www.nexusmods.com/skyrimspecialedition/mods/26627)
 
-## Better Power Attack Direction Control
+"Experience gameplay focused on combos and synergy. Lessen the need for menus or hotkeys through a system where swapping spells and weapons is streamlined and rewarding. Continue the fight at 0 magicka by using new spell types. Enjoy a plethora of new sounds and visual effects. Grow in power by playing skillfully, not just from levels and gear."
 
-## Precision / Precision Creatures
+Spellsiphon is, at it's core, a Spell mod. The spells it adds, however, act under an entirely different set of rules than other spells. You are able to cast these spells with no Magicka, instead taking "essence" from the Land, Dead, or Living to choose your element and further cast your spells. The mod also comes with a load of extra mechanics that complement this basic "Draw" and cast from elements. This mod contains far too much content to cover in a description. As such, the mod includes a rather in depth in-game tutorial that you can initiate at any time by reading the "Spellsiphon" book added to your inventory on a new game.
 
-## For Honor Power Attack
+## [Ghost Mechanics and Shaders Restored](https://www.nexusmods.com/skyrimspecialedition/mods/55976)
 
-## Vanguard - Bash Behaviors Overhaul
+"Ghosts just became your worst nightmare...I restored a cut mechanic to all ghosts and familiars which makes all normal weaponry and spells ineffective against them: When you hit a ghost with an unsuitable spell or weapon the ghost will fade out and turn invincible for 3 seconds. You can still damage them with normal spells and weaponry but only every 3 seconds."
 
-## POISE - Stagger Overhaul / Poisebreaker Addon
+This mod adds some spice to combat against any type of ghost enemies. Unless you strike them with a weapon or spell that is suitable for fighting undead, you will only be able to hit them every 3 seconds. This mechanic forces you to be prepared for this type of enemy, or suffer from a rather large handicap. On top of this, the mod enhances the ghost shaders quite a bit.
+
+## [Better Power Attack Direction Control](https://www.nexusmods.com/skyrimspecialedition/mods/49648)
+
+"In vanilla Skyrim, the direction that player character would pick when doing power attack is not decided by the real input of your device (gamepad or keyboard). Instead, it decided by the movement direction and movement speed of the player character at the moment the power attack action start...with this mod the power attack direction will decided by the real input of your gamepad or keyboard"
+
+Simply put, this mod makes power attacks respect the input you are giving with your keyboard. Without this mod, all sorts of wonky things can occur during combat if you attempt to power attack right after a dodge or sprint, potentially throwing off the combat experience quite a bit. This mod remedies that problem.
+
+It should be noted that directional power attacks do not exist with MCO, but this mod still prevents the issues described above from occurring.
+
+## [Precision](https://www.nexusmods.com/skyrimspecialedition/mods/72347)
+
+"Physically accurate, true Havok collisions for melee. Procedural, physics-based hit reactions. Weapon trails. Hitstop and camera shake. Recoils when hitting certain materials. Supports both first person and third person, as well as other NPCs and creatures."
+
+This mod does away with the cone-style hitbox that comes with vanilla Skyrim. Instead of simply hitting all enemies in a cone in front of you when you swing a weapon, this mod adds real hitboxes to weapons, that actually encompass the size of the weapon. This means that weapons will only hit things that they are physically touching in the world! This enables you to perform a wide variety of new maneuvers in combat, including jumping over a swing! Beyond that, it increases immersion immensely to have weapons with true hitboxes, like a modern game.
+
+The mod also includes a few other features that enhances the reactivity of the character when hitting things wit their weapon and being hit by weapons.
+
+### [Precision Creatures](https://www.nexusmods.com/skyrimspecialedition/mods/74887)
+
+This addon to Precision adds true havok hitboxes to the attacks of Werewolves, Vampire Lords, and Draugr. This makes fighting these enemies (especially Werewolves...) much more realistic, and inline with humanoid NPCs.
+
+## [For Honor Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/87228)
+
+This very simple mod changes the Power Attack functionality to be used with your Right Mouse-Click, instead of holding your Left Mouse-Click. This makes it much more smooth to combo from light attacks to power attacks.
+
+When you have a spell equipped in your non-weapon hand, you will still power attack by holding Left Mouse-Click, to allow you to still use both hands.
+
+## [Vanguard - Bash Behaviors Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/52633)
+
+"Changes how most of the Bashing work, NPC bashing have been completely overhauled to be more telegraphed instead of being too fast to give room to dodge or parry without the use of scripts...Players also get different types of bashing depending on equipped item, not just a visual change but the movement and the speed of the bash now varies to give variety on the approach of certain weapons"
+
+Completely overhauling the power bash, this mod introduces a set of unique behavioral animations that will replace the bashing animations for all weapons and shields. These animations will have movement data, and behave much like a typical weapon attack. This not only increases variety in your own combat routine, it allows you to more easily avoid enemy bash attacks. In vanilla, these attacks are almost instant, and enemies do them all the time. Each bash animation is unique, with only a select few weapons sharing the same animation.
+
+## POISE - Stagger Overhaul
+
+### Poisebreaker Addon
 
 ## Stagger Direction Fix
 
