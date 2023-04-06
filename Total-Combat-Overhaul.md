@@ -1,5 +1,3 @@
-> *Outlining thoughts for later. Each mod will be expanded upon greatly. This is still in progress!*
-
 TPF- Zediious Sprinkles has a heavy focus on improving the third-person combat experience. Over the past few years, there has been an emergence of a large amount of game-changing mods in the combat/animations scene. Below you will find the notable mods that overhaul combat in this list. Some of these are regarding animations, but only for combat-based animations.
 
 ## [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
@@ -198,9 +196,20 @@ This (potentially controversial) mod prevents NPCs from moving while they are ch
 
 ## New Creature Animations
 
-### MCO Creatures
-### New Creature Animation mod series
+### [MCO Creatures - Preview](https://www.skyrim-guild.com/mods/creatures)
 
-## Flinching
+This mod (which could be considered an addon to MCO), adds unique behavioral attack animations to a few creatures in the game, bringing combat with these beasts up to par with humanoid combat. The creatures modifed by this mod includes Wolves, Sabercats, and Bears (Dragons in the next version!).
 
-## Comprehensive First Person Animation Overhaul
+### New Creature Animation Mods from stuxjr
+
+This collection of Creature Animation mods adds a variety of new behavioral attacks to a variety of creatures. These animations truly do spice up combat with these creatures, similarly to MCO Creatures. This set of mods covers [Frost Atronachs](https://www.nexusmods.com/skyrimspecialedition/mods/84568), [Trolls](https://www.nexusmods.com/skyrimspecialedition/mods/84026), [Werewolves](https://www.nexusmods.com/skyrimspecialedition/mods/83806), [Falmer](https://www.nexusmods.com/skyrimspecialedition/mods/83572), [Giants](https://www.nexusmods.com/skyrimspecialedition/mods/83317), [Lurkers](https://www.nexusmods.com/skyrimspecialedition/mods/83105), and [Rieklings/Goblins](https://www.nexusmods.com/skyrimspecialedition/mods/82974).
+
+## [Flinching](https://www.nexusmods.com/skyrimspecialedition/mods/42550)
+
+This mod adds a simple flinch/pushback to enemies/the player when they are hit by a weapon. This effect is subtle and does not any effect on gameplay, but adds quite a bit of immersion to your strikes.
+
+## [Comprehensive First Person Animation Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/87169)
+
+"Adds thousands (yes, I checked and it is actually in the thousands) of first person animations that overwrite the janky and outdated vanilla ones. Includes unique animations depending on weapon type (so axes, maces, and daggers are no longer used like swords)"
+
+This modlist is geared around 3rd person gameplay, but I've included this mod to help make the 1st person experience a lit better. This mod completely overhauls every single 1st person animation in the game, bringing them more inline with a modern 1st person combat game. These animations are the best that exist for 1st person.
