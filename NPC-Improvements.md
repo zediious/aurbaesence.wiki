@@ -1,4 +1,4 @@
-Outlining thoughts for later. Each mod will be expanded upon greatly.
+> Outlining thoughts for later. Each mod will be expanded upon greatly.
 
 ## Nether's Follower Framework
 
