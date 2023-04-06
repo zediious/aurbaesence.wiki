@@ -1,69 +1,69 @@
-Outlining thoughts for later. Each mod will be expanded upon greatly.
+> Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-- Timing is Everything
+## Timing is Everything
 
-- The Choice is Yours
+## The Choice is Yours
 
-- Radiant Requirements
+## Radiant Requirements
 
-- At Your Own Pace modules
+## At Your Own Pace modules
 
-- College of Winterhold - Quest Expansion
+## College of Winterhold - Quest Expansion
 
-- Skyrim Extended Cut - Saints and Seducers
+## Skyrim Extended Cut - Saints and Seducers
 
-- A Lovely Letter - Alternate Routes
+## A Lovely Letter - Alternate Routes
 
-- Save the Icerunner - Lights Out Alternate Routes
+## Save the Icerunner - Lights Out Alternate Routes
 
-- Finding Deerkethus
+## Finding Deerkethus
 
-- Finding Helgi and Laelette
+## Finding Helgi and Laelette
 
-- Finding Susanna Alive
+## Finding Susanna Alive
 
-- Innocence Lost - Quest Expansion
+## Innocence Lost - Quest Expansion
 
-- Caught Red Handed - Quest Expansion
+## Caught Red Handed - Quest Expansion
 
-- Nilheim - Misc Quest Expansion
+## Nilheim - Misc Quest Expansion
 
-- Somebody Else's Problem - Ignore the Forsworn Conspiracy
+## Somebody Else's Problem - Ignore the Forsworn Conspiracy
 
-- House of Horrors - Quest Expansion
+## House of Horrors - Quest Expansion
 
-- Boethiah for Good Guys
+## Boethiah for Good Guys
 
-- The Only Cure - Quest Expansion
+## The Only Cure - Quest Expansion
 
-- The Whispering Door - Quest Expansion
+## The Whispering Door - Quest Expansion
 
-- Improved Companions - Questline Tweaks
+## Improved Companions - Questline Tweaks
 
-- The Companions - Don't be a Milk Drinker
+## The Companions - Don't be a Milk Drinker
 
-- More Radiant Quests for The Companions
+## More Radiant Quests for The Companions
 
-- Improved College Entry - Questline Tweaks
+## Improved College Entry - Questline Tweaks
 
-- Misc College of Winterhold Tweaks
+## Misc College of Winterhold Tweaks
 
-- Choose your own Arch-Mage
+## Choose your own Arch-Mage
 
-- Finding Velehk Sain
+## Finding Velehk Sain
 
-- Thieves Guild Requirements
+## Thieves Guild Requirements
 
-- Parthurnaax - Quest Expansion
+## Parthurnaax - Quest Expansion
 
-- Serana Relationship Revamped
+## Serana Relationship Revamped
 
-- Headhunter - Bounties Redone
+## Headhunter - Bounties Redone
 
-- Buyable Golden Claw / Silence is Golden
+## Buyable Golden Claw / Silence is Golden
 
-- More Thalmor Dossiers
+## More Thalmor Dossiers
 
-- Destination Weddings / Better Weddings Guests
+## Destination Weddings / Better Weddings Guests
 
-- Reasonable Quest Rewards
+## Reasonable Quest Rewards
