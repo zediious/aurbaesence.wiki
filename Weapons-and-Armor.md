@@ -2,35 +2,33 @@ Outlining thoughts for later. Each mod will be expanded upon.
 
 https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md
 
-- Artifact Mods
-  - Zim's Immersive Artifacts
-  - ArteFakes - Unique Artifacts Replacer
-  - Unique Unique's Re-Ported
-  - JS Unique Utopia - Daggers
-  - Dawnbreaker Animation
-  - Volendrung Animation
-  - Nightingale Bow Animation
-  - Spellbreaker Remesh
-  - Chillrend Visual Overhaul
-  - Deathbrand Redux
-  - Gauldurbrand
-  - Grimsever - Frigid Fang of the Lioness
-  - Armor of Yngol
-  - Ancient Falmer Armor Replacer
-  - Ahzidal's Armor Replcer
+## Artifact Mods
+### Zim's Immersive Artifacts
+### ArteFakes - Unique Artifacts Replacer
+### Unique Unique's Re-Ported
+### JS Unique Utopia - Daggers
+### Dawnbreaker Animation
+### Volendrung Animation
+### Nightingale Bow Animation
+### Spellbreaker Remesh
+### Chillrend Visual Overhaul
+### Deathbrand Redux
+### Gauldurbrand
+### Grimsever - Frigid Fang of the Lioness
+### Armor of Yngol
+### Ancient Falmer Armor Replacer
+### Ahzidal's Armor Replcer
 
-- Forsworn Armor Redux
+## Forsworn Armor Redux
 
-- Mephala's Prelate - Morag Tong Armor
+## Mephala's Prelate - Morag Tong Armor
 
-- Modernize - HDT Clothing
+## Modernize - HDT Clothing
 
-- Leanwolf's Better shaped weapons
+## Leanwolf's Better shaped weapons
 
-- Sleeved Stormcloaks/Guards
+## Sleeved Stormcloaks/Guards
 
-- New Legion
+## New Legion
 
-- Sleek Wolf Armor Replacer
-
-- 
+## Sleek Wolf Armor Replacer
