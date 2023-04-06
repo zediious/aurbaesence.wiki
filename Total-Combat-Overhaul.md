@@ -138,13 +138,13 @@ It should be noted that directional power attacks do not exist with MCO, but thi
 
 "Physically accurate, true Havok collisions for melee. Procedural, physics-based hit reactions. Weapon trails. Hitstop and camera shake. Recoils when hitting certain materials. Supports both first person and third person, as well as other NPCs and creatures."
 
-This mod does away with the cone-style hitbox that comes with vanilla Skyrim. Instead of simply hitting all enemies in a cone in front of you when you swing a weapon, this mod adds real hitboxes to weapons, that actually encompass the size of the weapon. This means that weapons will only hit things that they are physically touching in the world! This enables you to perform a wide variety of new maneuvers in combat, including jumping over a swing! Beyond that, it increases immersion immensely to have weapons with true hitboxes, like a modern game.
+This mod does away with the cone-style hit-box that comes with vanilla Skyrim. Instead of simply hitting all enemies in a cone in front of you when you swing a weapon, this mod adds real hit-boxes to weapons, that actually encompass the size of the weapon. This means that weapons will only hit things that they are physically touching in the world! This enables you to perform a wide variety of new maneuvers in combat, including jumping over a swing! Beyond that, it increases immersion immensely to have weapons with true hit-boxes, like a modern game.
 
-The mod also includes a few other features that enhances the reactivity of the character when hitting things wit their weapon and being hit by weapons.
+The mod also includes a few other features that enhances the reactivity of the character when hitting things with their weapon and being hit by weapons.
 
 ### [Precision Creatures](https://www.nexusmods.com/skyrimspecialedition/mods/74887)
 
-This addon to Precision adds true havok hitboxes to the attacks of Werewolves, Vampire Lords, and Draugr. This makes fighting these enemies (especially Werewolves...) much more realistic, and inline with humanoid NPCs.
+This addon to Precision adds true hit-boxes to the attacks of Werewolves, Vampire Lords, and Draugr. This makes fighting these enemies (especially Werewolves...) much more realistic, and inline with humanoid NPCs.
 
 ## [For Honor Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/87228)
 
@@ -158,15 +158,37 @@ When you have a spell equipped in your non-weapon hand, you will still power att
 
 Completely overhauling the power bash, this mod introduces a set of unique behavioral animations that will replace the bashing animations for all weapons and shields. These animations will have movement data, and behave much like a typical weapon attack. This not only increases variety in your own combat routine, it allows you to more easily avoid enemy bash attacks. In vanilla, these attacks are almost instant, and enemies do them all the time. Each bash animation is unique, with only a select few weapons sharing the same animation.
 
-## POISE - Stagger Overhaul
+## [POISE - Stagger Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/72653)
 
-### Poisebreaker Addon
+"A near complete gutting of the vanilla stagger system for something more inspired by traditional fighting games...Vanilla stagger mechanics are quite literally RNG based. Which makes sense when you consider that Bethesda's original idea for combat was a very fast paced, free-flowing, strafe based hack and slash. However, in 2022, everyone seems to have adopted more modern mechanics in the modding community, and fighting games like Street Fighter, Mortal Kombat, and even those terrible fucking Souls titles, have always meant alot to me."
 
-## Stagger Direction Fix
+As Loki eloquently put it, Skyrim's stagger mechanics sort of made sense for it's original combat, but that is not what we have anymore with this list. POISE overhauls the staggering system in the game completely, adding four tiers of "stagger" that you will reach progressively as you get hit, losing your *poise*.
 
-## zxlice's Ultimate Potion Animation
+Your and your enemies current poise is determined by a number of features including your equipped weight, and your weapon. With higher poise, you will be able to endure more hits before you are staggered.
 
-## SCAR - Skyrim Combos AI Revolution
+### [Poisebreaker - Addon for POISE](https://www.nexusmods.com/skyrimspecialedition/mods/74032)
+
+"Poisebreaker is a rebalance and partial rework of Loki’s Poise mod to better integrate into the rest of Skyrim. This mod is intended for players using modern ARPG combat frameworks such as MCO: in conjunction with such mods, the Poise system serves as a punishment for missing attacks."
+
+This mod makes quite a bit of tweaks to the POISE mod's settings and the way it works in general, to make it work a bit better with some of the other combat mods we are using.
+
+## [Stagger Direction Fix](https://www.nexusmods.com/skyrimspecialedition/mods/43339)
+
+"A skse plugin that fix the character's wrong stagger direction bug when the stagger triggered by spell, shout and range weapon...In the vanilla game,  When a character trigger a stagger that caused through a ranged attack, including spell, shout, range weapon and less power. The playing stagger animation direction won't be correct when the attack is come from the target's backward...Character's body will fall backward still instead of fall forward, which is obviously against the normal physical principle...This mod is aimed to fix this issue, now after installed this mod the character will stagger forwardly when it received stagger-causing attack come from its backward."
+
+Due to the way MCO and our other combat mods work, this vanilla issue is exacerbated quite a bit. Now, enemies and the player will *always stagger in the correct direction.
+
+*POISE's Tier-4 stagger animation moves you quite a bit, and this can potentially be sent in the wrong direction if it is triggered by a Wildcat injury.
+
+## [zxlice's Ultimate Potion Animation](https://www.nexusmods.com/skyrimspecialedition/mods/45182)
+
+This mod adds an animation that plays whenever you drink a potion, very simply. This animation allows you to continue walking while you are drinking the potion, but you cannot run. This forces you to think about when you will drink potions in combat, as it will leave you vulnerable or a short time, without completely locking you in place.
+
+## [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014)
+
+"SKSE plugin that brings up the modern (action) game‘s combos attack AI into Skyrim...The vanilla skyrim game engine does not have the concept of combos attack at all, except the right to left and left to right swing attack...SCAR introduces a dynamic and highly customizable AI attack system to the game...NPCs would check the range of distance and angle as well as other conditions before every strike, pick up the attack action that meet the criteria, then perform it."
+
+In short, this mod allows enemy NPCs to use the movesets from MCO - Modern Combat Overhaul, and to use them in smart and intelligent ways. You will find that enemies will now combo the fuck out of you! Enemies will intelligently use any MCO moveset that they can use based on their equipped weapon. All of the MCO movesets animations that we are using in this list fully support SCAR, and you will see them used by the enemy.
 
 ## Enemy Magelock - NPC Magic Casting Commitment
 
