@@ -190,7 +190,11 @@ This mod adds an animation that plays whenever you drink a potion, very simply. 
 
 In short, this mod allows enemy NPCs to use the movesets from MCO - Modern Combat Overhaul, and to use them in smart and intelligent ways. You will find that enemies will now combo the fuck out of you! Enemies will intelligently use any MCO moveset that they can use based on their equipped weapon. All of the MCO movesets animations that we are using in this list fully support SCAR, and you will see them used by the enemy.
 
-## Enemy Magelock - NPC Magic Casting Commitment
+## [Enemy Magelock - NPC Magic Casting Commitment](https://www.nexusmods.com/skyrimspecialedition/mods/49378)
+
+"A really simple mod to switch up combat rhythm especially for those who love enemy spawn mods and spell distributor mods, Enemy Magelock, Commits the NPC in place when they cast magic animations to avoid them cheesing at you by closing you down or running away when Casting, they are now fully commited to there cast to encourage skill based gameplay."
+
+This (potentially controversial) mod prevents NPCs from moving while they are charging up a spell. NPCs have a habit of charging into your face casting a concentration spell, which can end up being just plain annoying. You may find that enemy mages can stand still out of your sight, never letting loose their spell so they can search for you. If you find that this mod is not for you, it is possible to remove it by disabling the mod, running nemesis, and updating the Nemesis Engine/generating new animations. In the future, a more succinct guide will be provided to remove potentially unwanted mods such as this one.
 
 ## New Creature Animations
 
