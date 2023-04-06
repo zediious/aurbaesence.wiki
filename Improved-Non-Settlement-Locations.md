@@ -1,4 +1,4 @@
-Outlining thoughts for later. Each mod will be expanded upon greatly.
+> Outlining thoughts for later. Each mod will be expanded upon greatly.
 
 ## Obscure's College of Winterhold / Bibliophile's Arcaneum
 
