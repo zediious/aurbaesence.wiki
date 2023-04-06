@@ -5,7 +5,7 @@ Outlining thoughts for later. Each mod will be expanded upon greatly.
 ## Capital Windhelm Expansion
 
 ## JK's Skyrim
-### Only used for Riften, Markarth, Solitude, and Riverwood
+Only used for Riften, Markarth, Solitude, and Riverwood
 ### Solitude Skyway
 ### Riften Docks Overhaul
 
