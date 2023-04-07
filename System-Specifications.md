@@ -1,5 +1,3 @@
-### System Specifications
-
 When running this mod list, my FPS is 60 in 99% of interior spaces, and can dip into ~40 in heavy outdoor areas. My specs are as follows. Please use this as a guideline to see if you are able to run this modlist. Anything better than the below specifications will have little to no performance issues with this list. 
 
 If you have worse specifications, you can manually disable ENB and many of the texture mods in the list. I plan to create a "Performance Edition" of the mod list that will contain next to zero taxing graphical modifications.
