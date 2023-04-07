@@ -1,4 +1,4 @@
-### Wabbajack Installation
+## Wabbajack Installation
 1. Download the latest [Wabbajack Installer](https://github.com/wabbajack-tools/wabbajack/releases). Do not run anything until instructed to do so.
 
 2. Create a new folder in the root of the drive where you want Wabbajack to be installed. (C:\ will be used as an example, but it can be placed in any drive.) Name this folder “Wabbajack”. **Important!:** Wabbajack must be placed in a separate folder from where the installation will occur. 
@@ -9,7 +9,7 @@
 
 5. Ensure that Wabbajack.exe is placed in C:\Wabbajack.
 
-### Mod List Installation
+## Mod List Installation
 1. Download the latest [mod list .wabbajack file](https://drive.google.com/drive/folders/1T34Kdhm9UC6soylcPfMPODPD-lVpAv7o?usp=sharing). In the future, you will be able to install the modlist from the Wabbajack gallery UI, and these instructions will change.
 
 2. Once downloaded, double click the downloaded .wabbajack file. You may need to select *Open with* and select the Wabbajack application for this to work.
