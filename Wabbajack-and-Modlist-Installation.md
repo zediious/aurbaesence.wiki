@@ -12,7 +12,7 @@
 ## Mod List Installation
 1. Download the latest [mod list .wabbajack file](https://drive.google.com/drive/folders/1T34Kdhm9UC6soylcPfMPODPD-lVpAv7o?usp=sharing). In the future, you will be able to install the modlist from the Wabbajack gallery UI, and these instructions will change.
 
-2. Once downloaded, double click the downloaded .wabbajack file. You may need to select *Open with* and select the Wabbajack application for this to work.
+2. Once downloaded, double click the downloaded .wabbajack file. You may need to right click the file, select *Open with*, and select the Wabbajack application for this to work.
 
 3. Wabbajack will open at this point. Set the Installation Location to C:\tpfzs (or wherever you created that directory). The download location does not need to be set manually unless you have drive space limitations. Downloading to a separate folder is fine (for example, on a HDD), but as before it is recommended that the actual install be placed on a SSD. **Important!:** Do not install the modlist to your Skyrim SE installation folder OR the folder that Wabbajack.exe is in. Seriously, this is VERY important. If you are at all confused by this, PLEASE reach out on our Discord!
 
