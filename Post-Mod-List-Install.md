@@ -62,7 +62,7 @@ By using the **"Let Time Pass"** power, you are able to basically wait for a sig
 
 If you use the **"Remember your Past"** power, you will enter a special area where you will "write" your characters backstory. Walk up to the large tome in the center of the room and activate it with E (this does not have a visible activator text, activate it anyways). This will bring up a smithing style menu, where you can use your "resources", which represent your "trait counts" (similar to how character creation in Fallout games works) to select what traits your character has.
 
-These traits are not made immediately obvious from the selections. This is by design, you are meant to choose options that would suit your character, which will in turn give you a set up buffs/debuffs that suit your choices. You will also receive starting skill changes based on these choices.
+These traits are not made immediately obvious from the selections. This is by design, you are meant to choose options that would suit your character, which will in turn give you a set of buffs/debuffs that suit your choices. You will also receive starting skill changes based on these choices.
 
 After you have exhausted all options in the tome, walk into the dark end of the hallway and wait. The mod takes some time to finalize everything and send you back to your original location. You can run around and look at the things that are in the hall to pass time.
 
