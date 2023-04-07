@@ -60,7 +60,7 @@ By using the power **"Forget your Past"** you will start the game like vanilla, 
 
 If you use the **"Remember your Past"** power, you will enter a special area where you will "write" your characters backstory. Walk up to the large tome in the center of the room and activate it with E (this does not have a visible activator text, activate it anyways). This will bring up a smithing style menu, where you can use your "resources", which represent your "trait counts" (similar to how character creation in Fallout games works) to select what traits your character has. These traits are not made immediately obvious from the selections. This is by design, you are meant to choose options that would suit your character, which will in turn give you a set up buffs/debuffs that suit your choices. You will also receive starting skill changes based on these choices.
 
-By using the "Let Time Pass" power, you are able to basically wait for a significant period of time. This allows you to emulate "settling down" after accomplishing a major task such as completing a questline. This is entirely a roleplay feature, and you are free to not make use of this mod at all if it does not interest you.
+By using the **"Let Time Pass"** power, you are able to basically wait for a significant period of time. This allows you to emulate "settling down" after accomplishing a major task such as completing a questline. This is entirely a roleplay feature, and you are free to not make use of this mod at all if it does not interest you.
 
 ### [Sets of Skills](https://www.nexusmods.com/skyrimspecialedition/mods/55535)
 
