@@ -1,14 +1,14 @@
-### Launching Mod Organizer 2
+## Launching Mod Organizer 2
 1. Navigate to C:\tpfzs (or wherever you installed the mod list) and open ModOrganizer.exe.
 
 2. If you don't have Microsoft VC_Redist installed, you may see an error. You can download the latest versions [here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
 3. A dialogue will appear and ask if you want to associate Mod Organizer with nxm links. Click **Yes.**
 
-### ENB
+## ENB
 ENB is not required per say to use this mod list, but many visual mods in the list rely on ENB and may not work properly without it. As such, there is currently no support for removing the ENB. It is possible to do such, by simply disabling the ENB related mods in the load order, but I cannot offer support if you do this. As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
 
-### Launching the Game
+## Launching the Game
 The hard part is now over. Carry on, the end is in sight!
 
 1. In Mod Organizer 2, select SKSE from the drop-down menu next to the Run button and click Run. You should ALWAYS run the mod list with the SKSE executable, do NOT use the Skyrim SE executable. You can create a shortcut on your desktop if you wish using the Shortcut button under the Run button.
@@ -21,11 +21,11 @@ The hard part is now over. Carry on, the end is in sight!
 
 5. Once you see that no more items are appearing in the list in the top left, you can proceed to the next steps.
 
-### The MCM Settings
+## The MCM Settings
 
 By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings. You will, however, need to configure the MCM for two mods;
 
-**Shadow of Skyrim**
+### Shadow of Skyrim
 
 MCM Recorder successfully configures this mod most of the time, but occasionally it does not (this is being looked into). Check if it was enabled by doing the following;
 
@@ -38,23 +38,23 @@ If the "Enabled" checkbox is not checked, check it and allow the mod to initiali
 1) Respawn Tab > Respawn Location > Set to **Last Location**
 2) Developer Tab > Check Enable Developer Mode AND Alternate Start Compatibility (this is the only necessary setting)
 
-**Thieves Guild Requirements**
+### Thieves Guild Requirements
 
 MCM Recorder fails to configure this mod due to some issues with how TGR has created it's MCM. The Alternate Locations for Gems setting from this mod currently has an issue where a gem in The Frozen Hearth (Winterhold inn) will be placed outside of the building bounds. This can easily be fetched using the TCL console command, but you may want to avoid this setting until I have created a patch and released a new version with that patch.
 
-**DynDOLOD**:
+### DynDOLOD 
 
 After you have entered an exterior world space for the first time, DynDOLOD will enable. You can then edit the MCM configuration to modify your tree render distance among other settings. These configuration options can have a drastic effect on performance, so change them wisely.
 
 You are welcome to change the other MCM configurations as you wish, especially hotkeys. Do note, however, that some options may change the experience drastically, or introduce bugs that are alleviated by disabling that setting. If you are unsure, please ask in our Discord about the setting.
 
-### Finalizing your Character
+## Finalizing your Character
 
-## Dealing with Backstories
+### Dealing with Backstories
 
-## Sets of Skills
+### Sets of Skills
 
-### Final Thoughts & Best Practices
+## Final Thoughts & Best Practices
 
 - If you are not familiar with the contents of this modlist, you can view the **Notable Mods** sections in the Wiki sidebar for a full-detailed breakdown of all the important mods in this list (this section is still a WIP!). You can also view the Load Order Library list at the link in the sidebar to view the full mod list.
 
