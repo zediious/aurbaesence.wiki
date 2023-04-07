@@ -6,7 +6,7 @@
 3. A dialogue will appear and ask if you want to associate Mod Organizer with nxm links. Click **Yes.**
 
 ## ENB
-ENB is not required per say to use this mod list, but many visual mods in the list rely on ENB and may not work properly without it. As such, there is currently no support for removing the ENB. It is possible to do such, by simply disabling the ENB related mods in the load order, but I cannot offer support if you do this. As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
+ENB is not required per se to use this mod list, but many visual mods in the list rely on ENB and may not work properly without it. As such, there is currently no support for removing the ENB. It is possible to do such, by simply disabling the ENB related mods in the load order, but I cannot offer support if you do this. As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
 
 ## Launching the Game
 The hard part is now over. Carry on, the end is in sight!
