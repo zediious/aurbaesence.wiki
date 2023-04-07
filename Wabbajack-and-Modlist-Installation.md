@@ -1,5 +1,5 @@
 ## Wabbajack Installation
-1. Download the latest [Wabbajack Installer](https://github.com/wabbajack-tools/wabbajack/releases). Do not run anything until instructed to do so.
+1. Download the latest [Wabbajack Installer .exe](https://github.com/wabbajack-tools/wabbajack/releases). Do not run anything until instructed to do so.
 
 2. Create a new folder in the root of the drive where you want Wabbajack to be installed. (C:\ will be used as an example, but it can be placed in any drive.) Name this folder “Wabbajack”. **Important!:** Wabbajack must be placed in a separate folder from where the installation will occur. 
 
