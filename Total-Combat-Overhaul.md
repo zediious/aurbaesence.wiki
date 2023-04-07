@@ -198,7 +198,7 @@ This (potentially controversial) mod prevents NPCs from moving while they are ch
 
 ### [MCO Creatures - Preview](https://www.skyrim-guild.com/mods/creatures)
 
-This mod (which could be considered an addon to MCO), adds unique behavioral attack animations to a few creatures in the game, bringing combat with these beasts up to par with humanoid combat. The creatures modifed by this mod includes Wolves, Sabercats, and Bears (Dragons in the next version!).
+This mod (which could be considered an addon to MCO), adds unique behavioral attack animations to a few creatures in the game, bringing combat with these beasts up to par with humanoid combat. The creatures modifed by this mod includes Wolves, Sabercats, Bears and Dragons!.
 
 ### New Creature Animation Mods from stuxjr
 
