@@ -31,9 +31,7 @@ As of v0.9.2, the modlist requires ~300GB (~108GB of Downloads/~184GB of Mods) o
 
 This list **requires** that you have the **latest** version of Skyrim installed on Steam. Do **NOT** use any downgrade patchers, Wabbajack will do this work for you.
 
-This list **does NOT support** any additional Creation Club content beyond the four defaults provided with the base game(Fishing, Saints and Seducers, Survival Mode, Rare Curios). The list was also not created around them, they were only recently added as a requirement for a Wabbajack list. These will be fully integrated soon! (Survival Mode and Saints and Seducers have been patched).
-
-Currently, any additional Creation Club content you have will be enabled and appear in game. Next release, this content will be forced to be blank by a blank plugin patch I will add. You will be able to disable that patch, to allow the additional content to load. Absolutely no support will be provided for this!
+This list **does NOT support** any additional Creation Club content beyond the four defaults provided with the base game (Fishing, Saints and Seducers, Survival Mode, Rare Curios). Any additional content will be disabled with no action required on your part. The list was also not created around them, they were only recently added. These will be fully integrated soon! (Survival Mode and Saints and Seducers have been patched).
 
 Support is **not** provided for adding to, changing, or removing mods from the modlist. If you’re uncertain of how to use xEdit at a minimum, making any changes at all is a great way to have a **Bad Time™**.
 
