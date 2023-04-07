@@ -48,6 +48,12 @@ After you have entered an exterior world space for the first time, DynDOLOD will
 
 You are welcome to change the other MCM configurations as you wish, especially hotkeys. Do note, however, that some options may change the experience drastically, or introduce bugs that are alleviated by disabling that setting. If you are unsure, please ask in our Discord about the setting.
 
+### Finalizing your Character
+
+## Dealing with Backstories
+
+## Sets of Skills
+
 ### Final Thoughts & Best Practices
 
 - If you are not familiar with the contents of this modlist, you can view the **Notable Mods** sections in the Wiki sidebar for a full-detailed breakdown of all the important mods in this list (this section is still a WIP!). You can also view the Load Order Library list at the link in the sidebar to view the full mod list.
