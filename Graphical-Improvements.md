@@ -12,7 +12,7 @@ This mod has a pretty drastic effect on the entire imagespace of the game in pra
 
 "This is a reasonably simple SKSE plugin which adjusts how shadows look so that they look more correct in cloudy and overcast lighting situations. Clear weather is unaffected."
 
-Simply put, this mod will soften/diffuse shadows when the weather outside would not cast such a sharp shadow. To understand best, [check this GIF from the mod page](https://i.imgur.com/mmGYVCw.mp4)
+Simply put, this mod will soften/diffuse shadows when the weather outside would not cast such a sharp shadow. To understand best, check out the images on the mod page, or get in game and see for yourself!
 
 ## [Storm Lightning](https://www.nexusmods.com/skyrimspecialedition/mods/29243)
 
