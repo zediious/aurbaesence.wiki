@@ -70,6 +70,8 @@ As you master classes, you will unlock new specialized classes based on the clas
 
 ## Final Thoughts & Best Practices
 
+- Report any bugs/issues or anything remotely odd on our issue tracker! Reporting issues you find helps to make this mod list better for everyone :)
+
 - If you are not familiar with the contents of this modlist, you can view the **Notable Mods** sections in the Wiki sidebar for a full-detailed breakdown of all the important mods in this list (this section is still a WIP!). You can also view the Load Order Library list at the link in the sidebar to view the full mod list.
 
 - Quicksaves are automatically turned into Manual Saves. It is recommended to save **early** and **often**. Every 15 minutes and before interacting with quest NPCs, quest objects, and entering new zones should be sufficient. **Old saves can be deleted, but forgetting to save loses progress forever!**
