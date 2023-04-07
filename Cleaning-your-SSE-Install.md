@@ -1,5 +1,3 @@
-### Skyrim Setup
-
 *These instructions are ripped directly from Living Skyrim's installation README. No reason to fix what ain't broke*
 
 As with any modlist, it is strongly recommended that you start with a clean, unmodified installation of Skyrim: Special Edition. To get your Skyrim SE to this state, follow these steps:
