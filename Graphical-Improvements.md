@@ -28,9 +28,7 @@ This mod causes lighting bolts and sheet lighting to strike during thunderstorms
 
 This very simple mod/SKSE plugin adds splashes and ripples when raindrops hit surfaces. Splashes will only appear within the player's view, reducing FPS impact. The mod also disables the fake ripple texture/shader on water, and adds real displacement based rippled to water when raindrops land on it.
 
-### [Rainbows](https://www.nexusmods.com/skyrimspecialedition/mods/88161)
-
-*The mod list is currently running an old/unsupported version of this mod. It will be updated on nest release.
+### [Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161)
 
 "This mod adds rainbows to the game...Rainbows appear if the weather changes from rainy to sunny within an hour between 7:00am and 10:30am or between 1:30pm and 5:00pm, with a default probability of 25%"
 
