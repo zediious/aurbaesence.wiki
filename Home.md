@@ -18,12 +18,9 @@ On top of enhancing the existing quests and locations in the game, the mod list 
 
 We are also adding a wide variety of New Creature mods to the game, from renowned authors such as [Mihail](https://www.nexusmods.com/skyrimspecialedition/users/37834630) and [4thUknown](https://www.nexusmods.com/skyrimspecialedition/users/49002333) and more! New creatures such as the [Bone Colossus](https://www.nexusmods.com/skyrimspecialedition/mods/24521), [Hungers](https://www.nexusmods.com/skyrimspecialedition/mods/84212), [Minotaurs](https://www.nexusmods.com/skyrimspecialedition/mods/34392), [Ogres](https://www.nexusmods.com/skyrimspecialedition/mods/59363), [Flesh Colossus](https://www.nexusmods.com/skyrimspecialedition/mods/55719), [Bogmort - Mud Monsters](https://www.nexusmods.com/skyrimspecialedition/mods/22447), [Undead Snow Elves](https://www.nexusmods.com/skyrimspecialedition/mods/87023), [A Plethora](https://www.nexusmods.com/skyrimspecialedition/mods/27354) [of new](https://www.nexusmods.com/skyrimspecialedition/mods/27518) [Dwarven](https://www.nexusmods.com/skyrimspecialedition/mods/27979) [automatons](https://www.nexusmods.com/skyrimspecialedition/mods/35975), and much more! You will always be finding new and interesting creatures to fight and get killed by!
 
-> *writing in progress, highlighting some points to expand upon*
+To seal it all off, this list is accompanied by a completely customized set of leveled lists for both armors and weapons, containing a massive number of mod-added equipment. Every leveled list has had a number of new weapons and armors placed into them, carefully choosing what should go where and balancing the stats of the new equipment to match the tier they are placed in. It will not be uncommon for you to never see a particular piece of vanilla equipment again, instead finding new equipment you may have never seen before! This not only increases your general loot variety, it increases the diversity of armors and weapons across every NPC in the game, and provides you with a large number of choices in equipping yourself. Some equipment that has been added can only be crafted, and you can easily request a blacksmith to do so with the [Honed Metal](https://www.nexusmods.com/skyrimspecialedition/mods/61015) mod.
 
-New Creatures
-
-Custom Armor/Weapon leveled lists utilizing a very large amount of mod-added equipment
-
+I have enjoyed playing and creating this mod list immensely, I hope it brings you the same joy it has brought to me :)
 
 ## Warnings/Disclaimers
 
