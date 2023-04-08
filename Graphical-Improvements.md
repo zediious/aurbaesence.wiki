@@ -87,9 +87,3 @@ This addon to Footprints utilizes Spell Perk Item Distributor to distribute the 
 "SKSE plugin that adds enb lights to (most)all particle based effect shaders. Supports effect shaders from all mods, no patches or conflict resolving needed."
 
 This mod adds light-emitting ENB visual upgrades to any effect shaders in the game. This allows things such as spells is in your hand to illuminate your surroundings. This mod is also used alongside a very wide variety of mods that adds similar ENB light to other things that would not have gotten them under this mod. Overall, these mods add a very large immersion boost to the game, allowing most things that should emit to light to do so.
-
-## [Skyrim - A Mountainous Experience](https://www.nexusmods.com/skyrimspecialedition/mods/43866)
-
-"Improves and fixes many of the issues found in the mountain meshes around Skyrim...used alongside Majestic Mountains"
-
-The Phoenix Flavor already includes [Majestic Mountains](https://www.nexusmods.com/skyrimspecialedition/mods/11052), which improves the mountains of Skyrim tremendously. This mod fixes and improves a wide variety of the mountain meshes to more seamlessly integrate with other mountain textures and the land around them.
