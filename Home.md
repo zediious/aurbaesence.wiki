@@ -8,7 +8,7 @@ Mod List + Archive Total Size: ~300GB
 
 > *writing in progress, highlighting some points to expand upon*
 
-Welcome to the Wiki for The Phoenix Flavor - Zediious Sprinkles! This mod list started life roughly 3 years as ago as an installation of [The Phoenix Flavor](https://loadorderlibrary.com/lists/the-phoenix-flavour). The mods that The Phoenix Flavor comes with brought the game up to a perfect Vanilla+ setup, but I realized immediately that I wanted to make some changes, in the name of breaking that "Vanilla+" moniker. I love Skyrim, but after you've played 3000+ hours, you begin to yearn for something *more*.
+Welcome to the Wiki for The Phoenix Flavor - Zediious Sprinkles! This mod list started life roughly 3 years as ago as an installation of [The Phoenix Flavor](https://loadorderlibrary.com/lists/the-phoenix-flavour). The mods that The Phoenix Flavor comes with brought the game up to a perfect Vanilla+ setup, but I realized immediately that I wanted to make some changes, in the name of breaking that "Vanilla+" moniker, using TPF as a graphical base for my adventure. I love Skyrim, but after you've played 3000+ hours, you begin to yearn for something *more*.
 
 As time went on, and more revolutionary combat/animation mods were released, this mod list now encompasses what I consider to be the perfect, modern Skyrim. Every aspect of vanilla combat has been nearly completely removed, in favor of mechanics that enforce a tactical playstyle, as well as look and behave like a modern Action RPG. The game will be hardly recognizable in term of movement, combat, and camera. Check the sidebar for a full list of the relevant mods and how the will affect your gameplay!
 
