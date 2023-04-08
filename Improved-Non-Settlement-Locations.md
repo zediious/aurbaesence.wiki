@@ -8,6 +8,8 @@
 
 ## JK's Overhauls
 
+## Ryn's Overhauls
+
 ## Lawbringer
 ### Halted Stream Mine addon
 ### Tactical Valtheim Addon
@@ -23,10 +25,6 @@
 ## Simple Player Home Improvements
 
 ## Store Entrance Doorbells
-
-## Ryn's Karthspire
-
-## Ryn's Lund's Hut
 
 ## Environs - The Greenwood Shack
 
