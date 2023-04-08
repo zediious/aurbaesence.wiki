@@ -1,6 +1,6 @@
 # The Phoenix Flavor - Zediious Sprinkles
 
-Current version: 4/6/2023 v0.9.2
+Current version: 4/8/2023 v0.9.3
 
 Mod List + Archive Total Size: ~300GB
 
