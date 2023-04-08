@@ -6,7 +6,19 @@ Mod List + Archive Total Size: ~300GB
 
 ## Preamble
 
-> *writing in progress, highlighting some points to expand upon* 
+> *writing in progress, highlighting some points to expand upon*
+
+Welcome to the Wiki for The Phoenix Flavor - Zediious Sprinkles! This mod list started life roughly 3 years as ago as an installation of [The Phoenix Flavor](https://loadorderlibrary.com/lists/the-phoenix-flavour). The mods that The Phoenix Flavor comes with brought the game up to a perfect Vanilla+ setup, but I realized immediately that I wanted to make some changes, in the name of breaking that "Vanilla+" moniker. I love Skyrim, but after you've played 3000+ hours, you begin to yearn for something *more*.
+
+As time went on, and more revolutionary combat/animation mods were released, this mod list now encompasses what I consider to be the perfect, modern Skyrim. Every aspect of vanilla combat has been nearly completely removed, in favor of mechanics that enforce a tactical playstyle, as well as look and behave like a modern Action RPG. The game will be hardly recognizable in term of movement, combat, and camera.
+
+This mod list does not stop at only influencing combat and animations. Just about every mechanic in the game has either been improved and/or replaced with new modern mechanics. We are also introducing entirely new mechanics, such as [Take a Peek](https://www.nexusmods.com/skyrimspecialedition/mods/66908), [Sneak Behavior Extensions- True Prone System](https://www.nexusmods.com/skyrimspecialedition/mods/87807), [Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/65136), [Maximum Carnage](https://www.nexusmods.com/skyrimspecialedition/mods/43494) and much more!
+
+Every single settlement in the game has been extensively modified and patched, to beautify, enhance the utility, and in some cases, lore and quests including new quests. Nearly every single vanilla location and interior has also been modified for the same purposes. Neither of these locations will look the same, and will all provide more content.
+
+On top of enhancing the existing quests and locations in the game, the mod list adds a plethora of Quest, New Lands, and Location mods such as Vicn's Trilogy of amazing Souls-style questline mods, [UNSLAAD](https://www.nexusmods.com/skyrimspecialedition/mods/11789), [VIGILANT](https://www.nexusmods.com/skyrimspecialedition/mods/11849), and [GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/32998) (GLENMORIL is still a WIP, but lots of content available!). These three quests alone are some of the best content you can play, expanding on the Elder Scrolls lore in ways that most mods do not, while offering that real lore in a Souls-style fashion. This is not it, however. We're also including amazing content mods such as [Beyond Reach](https://www.nexusmods.com/skyrimspecialedition/mods/3008), [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917), along with many addons for it, [Darkend](https://www.nexusmods.com/skyrimspecialedition/mods/10423), [The Wheels of Lull](https://www.nexusmods.com/skyrimspecialedition/mods/748), [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565), [Khajiit Will Follow](https://www.nexusmods.com/skyrimspecialedition/mods/2227), [Depths of the Reach](https://www.nexusmods.com/skyrimspecialedition/mods/77718), [G.R.I.M](https://www.nexusmods.com/skyrimspecialedition/mods/41816), and much more! You will be hard pressed to find yourself out of things to do in this mod list.
+
+
 
 This list is geared around playing in 3rd person, but does not require you to do so.
 
