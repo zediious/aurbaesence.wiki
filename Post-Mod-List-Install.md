@@ -25,7 +25,7 @@ The hard part is now over. Carry on, the end is in sight!
 
 ## The MCM Settings
 
-By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings. You will, however, need to configure the MCM for two mods;
+By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings. You will, however, need to configure the MCM for three mods;
 
 ### Shadow of Skyrim
 
