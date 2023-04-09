@@ -10,6 +10,7 @@
 > # Gameplay Guide - WIP
 
 - [Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character)
+- [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
 > ### Notable Mods
 
@@ -24,7 +25,6 @@
 - [Improved Non-Settlement Locations](https://github.com/zediious/tpfz-sprinkles/wiki/Improved-Non-Settlement-Locations)
 - [NPC Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Improvements)
 - [NPC Appearance Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Appearance-Overhauls)
-- [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
 > # Other List Information
 
