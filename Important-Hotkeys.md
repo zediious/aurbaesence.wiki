@@ -31,13 +31,21 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 
 - Open the iEquip loadout customization menu.
 
-# Movement and Combat
+# Movement
 
 ### L-ALT
 - Jump.
 
 ### L-SHIFT
 - Sprint.
+
+### SPACE
+- Perform a step dodge.
+
+### Double-tap SPACE
+- Perform a roll dodge.
+
+# Combat
 
 ### Mouse RIGHT-CLICK
 - Power Attack (**IMPORTANT:** when using magic, power attacking is done like vanilla, by holding LEFT-CLICK).
@@ -47,12 +55,6 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 
 ### Mouse BUTTON-5 (the mouse button further from you on most mice)
 - Target Lock-On.
-
-### SPACE
-- Perform a step dodge.
-
-### Double-tap SPACE
-- Perform a roll dodge.
 
 ### COMMA
 - Perform an animated taunt, which will temporarily boost your stats.
