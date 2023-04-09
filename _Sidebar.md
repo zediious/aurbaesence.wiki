@@ -9,7 +9,7 @@
 
 > ## Gameplay Guide - WIP
 
-## Notable Mods
+> ### Notable Mods
 
 - [Graphical Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/Graphical-Improvements)
 - [Total Combat Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Total-Combat-Overhaul)
