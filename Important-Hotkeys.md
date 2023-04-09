@@ -18,7 +18,10 @@
 - You will also use this key to favorite an item in your inventory. This will not conflict with the above
 
 ### Q
-- Open your Favorites Menu while outside your inventory. 
+- Open your Favorites Menu while outside your inventory.
+
+### Hold SHIFT + Scroll Mouse Wheel
+- Cycle through which item you want to interact with in the world while in 3rd person.
 
 # iEquip
 
