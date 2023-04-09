@@ -60,7 +60,7 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 - Block (can be used when dual-wielding or when you otherwise couldn't block).
 
 ### Mouse BUTTON-5 (the mouse button further from you on most mice)
-- Target Lock-On.
+- Target Lock-On. This key will also force the camera to face where your character is facing, if you have no lock on target.
 
 ### COMMA
 - Perform an animated taunt, which will temporarily boost your stats.
