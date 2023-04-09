@@ -93,6 +93,9 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 
 # Misc
 
+### Numpad ENTER
+- Select an object in the world for editing with Jaxonz Positioner. Check the MCM menu for the mod for a full list of hotkeys for moving items!
+
 ### BACKSPACE
 
 - Open the Immersive Equipment Displays configuration menu.
