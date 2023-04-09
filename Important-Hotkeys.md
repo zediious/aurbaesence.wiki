@@ -65,6 +65,8 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 ### L
 - Turn your Quick Light on/off (whether this light is a Candlelight spell or a lantern can be configured in the Quick Light MCM).
 
+# Horses
+
 ### ACTIVATE while sneaking and looking at owned horse
 - Access your Horse's saddlebags, for some additional storage
 
