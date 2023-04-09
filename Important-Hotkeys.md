@@ -67,3 +67,9 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 
 ### ACTIVATE while sneaking and looking at owned horse
 - Access your Horse's saddlebags, for some additional storage
+
+### ACTIVATE while riding a horse
+- You can now pick things up, talk to NPCs, and otherwise activate things in the world while riding a horse!
+
+### Hold ACTIVATE while riding a horse
+- Dismount the horse
