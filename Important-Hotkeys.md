@@ -73,3 +73,8 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 
 ### Hold ACTIVATE while riding a horse
 - Dismount the horse
+
+# Misc
+
+### F10
+- Open the OBody configuration menu. Here, you can manually change the body type your character is using, or the body type of an NPC you were looking at when you pressed the hotkey.
