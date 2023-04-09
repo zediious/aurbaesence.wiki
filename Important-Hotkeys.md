@@ -5,6 +5,9 @@
 ### X
 - Show/Hide your Compass and Clock.
 
+### Y
+- Unhide your iEquip loadout for a short time, without having to unequip your weapon.
+
 ### G
 - Switch the shoulder the third-person camera hovers over.
 
