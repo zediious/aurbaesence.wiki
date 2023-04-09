@@ -9,7 +9,13 @@
 - Switch the shoulder the third-person camera hovers over.
 
 ### Middle-Mouse Click
-- Switch from 1st person to 3rd person and vice-versa.
+- Switch from 1st person to 3rd person and vice-versa while outside of your inventory.
+
+### Middle-Mouse Click
+- You will also use this key to favorite an item in your inventory. This will not conflict with the above
+
+### Q
+- Open your Favorites Menu while outside your inventory. 
 
 # iEquip
 
