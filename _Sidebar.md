@@ -9,6 +9,8 @@
 
 > ## Gameplay Guide - WIP
 
+- [Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character)
+
 > ### Notable Mods
 
 - [Graphical Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/Graphical-Improvements)
