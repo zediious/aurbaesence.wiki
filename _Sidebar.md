@@ -7,7 +7,9 @@
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 - [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
-> ## Notable Mods - WIP
+> ## Gameplay Guide - WIP
+
+## Notable Mods
 
 - [Graphical Improvements](https://github.com/zediious/tpfz-sprinkles/wiki/Graphical-Improvements)
 - [Total Combat Overhaul](https://github.com/zediious/tpfz-sprinkles/wiki/Total-Combat-Overhaul)
