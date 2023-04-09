@@ -1,5 +1,3 @@
-## Creating your Character
-
 We use two mods that allow us to further differentiate our characters, building a backstory for them as well as defining their "class". Follow the steps below to set up and understand these two mods.
 
 ### [Dealing with Backstories](https://www.nexusmods.com/skyrimspecialedition/mods/61106)
