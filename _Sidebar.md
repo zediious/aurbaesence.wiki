@@ -1,13 +1,13 @@
-- [Preamble / Warnings and Disclaimers](https://github.com/zediious/tpfz-sprinkles/wiki)
+## [Preamble / Warnings and Disclaimers](https://github.com/zediious/tpfz-sprinkles/wiki)
 
-> ## Installing the Mod List
+> # Installing the Mod List
 
 - [System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
 - [Cleaning your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-SSE-Install)
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 - [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
-> ## Gameplay Guide - WIP
+> # Gameplay Guide - WIP
 
 - [Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character)
 
@@ -26,14 +26,14 @@
 - [NPC Appearance Overhauls](https://github.com/zediious/tpfz-sprinkles/wiki/NPC-Appearance-Overhauls)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
-> ## Other List Information
+> # Other List Information
 
 - [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
 - [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
 - [Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
 - [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
 
-> ## Misc Links
+> # Misc Links
 
 - [Discord](https://discord.gg/CvhTeavrcW)
 - [Bug & Suggestions Tracker](https://github.com/zediious/tpfz-sprinkles/issues)  
