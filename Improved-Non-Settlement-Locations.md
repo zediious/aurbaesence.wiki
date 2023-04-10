@@ -28,6 +28,8 @@
 
 ## Environs - The Greenwood Shack
 
+## Environs - Riften Warehouse
+
 ## Dungeons - Revisited
 
 ## Dark Anchors ruins and Dolmens
