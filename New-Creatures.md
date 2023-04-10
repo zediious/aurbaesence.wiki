@@ -21,7 +21,7 @@ Mihail has created a number of different new Dwarven Automatons, and we are usin
 ### Gargoyles
 ### Bone Colossus
 ### [Ice Titans](https://www.nexusmods.com/skyrimspecialedition/mods/47181)
-A now hidden creature mod from Mihail, this mod adds huge giant-like creates to some of the cold areas of Skyrim. These beasts are even taller than the Giants of Skyrim, and will force you to change your route if you are not prepared for them.
+A now hidden creature mod from Mihail, this mod adds huge giant-like creatures to some of the cold areas of Skyrim. These beasts are even taller than the Giants of Skyrim, and will force you to change your route if you are not prepared for them.
 ### Leshens
 ### Crystal Golems
 ### Iron Golems
