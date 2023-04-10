@@ -2,7 +2,12 @@
 
 ## Mihail Monsters and Animals
 
+Mihail has created the most creature mod for Skyrim. We are not using all of his creatures, but a select "few" that I believe are of the highest quality and fit into the world (a bit of stretch with some) as well as possible.
+
 ### Dwarven Automatons
+
+Mihail has created a number of different new Dwarven Automatons, and we are using six of them;
+
   - Colossus
   - Magetta
   - Driller
@@ -15,7 +20,8 @@
 ### Soul Trees
 ### Gargoyles
 ### Bone Colossus
-### Ice Titans
+### [Ice Titans](https://www.nexusmods.com/skyrimspecialedition/mods/47181)
+A now hidden creature mod from Mihail, this mod adds huge giant-like creates to some of the cold areas of Skyrim. These beasts are even taller than the Giants of Skyrim, and will force you to change your route if you are not prepared for them.
 ### Leshens
 ### Crystal Golems
 ### Iron Golems
