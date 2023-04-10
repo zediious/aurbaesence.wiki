@@ -23,9 +23,10 @@ This simple mod adds two new sea creatures to Skyrim's waters. These are placed 
 ### [Soul Trees (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/30368)
 This mod adds static "Soul Trees" to the Soul Cairn worldspace. These eldritch beings fit into the landscape quite well, and have some interesting mechanics.
 ### [Gargoyles (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/55620)
-### Bone Colossus
+This overhaul mod brings back a cut type of Gargoyle, and modifies the existing Gargoyles.
 ### [Ice Titans (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/47181)
 A creature mod from Mihail, this mod adds huge giant-like creatures to some of the cold areas of Skyrim. These beasts are even taller than the Giants of Skyrim, and will force you to change your route if you are not prepared for them.
+### [Bone Colossus](https://www.nexusmods.com/skyrimspecialedition/mods/24521)
 ### Leshens
 ### Crystal Golems
 ### Iron Golems
