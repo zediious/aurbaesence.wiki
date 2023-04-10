@@ -1,14 +1,16 @@
 > Outlining thoughts for later. Each mod will be expanded upon greatly.
 
-## Alternate Perspective
+## [Alternate Perspective](https://www.nexusmods.com/skyrimspecialedition/mods/50307)
 
 Alternate Perspective is a new take on an Alternate Start in Skyrim. Instead of beginning the game on the carriage to execution every time, you will instead spawn inside the Helgen Inn, within a room that you've "rented". Within here, you are able to select a number of different starting locations and scenarios by speaking to "The Messenger". Many of these scenarios are packed with the mod by default, but we are using a number of addons to the mod that create additional scenarios for you to begin the game with. The room also contains a variety of basic starting equipment for you to choose from, or you can kit your character out with any items you wish using the [AddItemMenu](https://www.nexusmods.com/skyrimspecialedition/mods/17563) item in your inventory (sometimes, different scenarios will also grant you additional equipment).
 
 Despite all this choice, you *also* have the option to simply walk out of the room without speaking to the "The Messenger", to enter the Helgen Inn proper. The room behind you will no longer be the same, and you can continue your journey from there. Speak to the Innkeeper and request a long stay, if you want to experience the *true* masterpiece of this mod.
 
-## Interesting NPCs + fixes
+## [Interesting NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/29194)
 
-## Beyond Reach
+One of my favorite content mods of all time, Interesting NPCs
+
+## [Beyond Reach](https://www.nexusmods.com/skyrimspecialedition/mods/3008)
 
 Beyond Reach adds a new, expansive region to the game world for players to explore. The mod takes place in the realm of High Rock, a rugged and dangerous land of treacherous mountains, ancient ruins, and hidden dangers. You can expect a wide range of new quests, characters, and factions to encounter as they journey through this new land.
 
@@ -16,7 +18,7 @@ In addition to the new content, Beyond Reach features unique gameplay mechanics 
 
 Overall, Beyond Reach is a highly ambitious and impressive mod that expands the scope of Skyrim and offers players an entirely new world to explore. With its rich lore, unique gameplay mechanics, and challenging new content, it's a must-play for any Skyrim fan looking for a fresh and exciting experience.
 
-## Beyond Skyrim - Bruma
+## [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917)
 
 Beyond Skyrim - Bruma is just one part of a huge Tamriel re-creation mod, that was released early. This mod allows us to visit the northernmost province of Cyrodill, Bruma. You can reach the area through the Pale Pass, south of Helgen.
 
