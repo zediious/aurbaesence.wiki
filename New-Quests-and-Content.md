@@ -8,7 +8,9 @@ Despite all this choice, you *also* have the option to simply walk out of the ro
 
 ## [Interesting NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/29194)
 
-One of my favorite content mods of all time, Interesting NPCs
+One of my favorite content mods of all time, Interesting NPCs adds "Over 250+ fully voiced NPCs, 25+ followers, 15+ marriage NPCs, and 50+ quests" to the game. All of these NPCs are placed in the world in the most natural of ways, usually placed within existing locations as if they were always there. All of these NPCs will offer you an extensive dialogue tree, filled with emotion and great writing/voice acting. A great number of these NPCs will offer you quests, many of which branch into large quest lines, or enable you to begin other quests in the mod.
+
+We are also using a number of mods to increase the efficiency of the mod, make some of the quests easier to begin, and bring the NPCs to the same visual level as the rest of Skyrim. Overall, this is an absolute staple in any load order I make, and I can tell you that there are a number of quests from this mod I have yet to touch. One of the greatest mods of all time.
 
 ## [Beyond Reach](https://www.nexusmods.com/skyrimspecialedition/mods/3008)
 
