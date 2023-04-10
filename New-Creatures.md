@@ -16,8 +16,10 @@ Mihail has created a number of different new Dwarven Automatons, and we are usin
   - Power Suits
   - Threshers
   - Defenders
-### Crows
-### Bone Hawk
+### [Crows](https://www.nexusmods.com/skyrimspecialedition/mods/50447)
+This mod adds Crows the game, which are hand placed in locations that would benefit from a bit of crow-iness. These crows will make their well know cawing sound, and add to the atmosphere of any location they are placed.
+### [Bone Hawk](https://www.nexusmods.com/skyrimspecialedition/mods/55619)
+With this mod, Mihail overhauls the Bone Hawk that flies around Castle Volkihar (you very well may have never seen this).
 ### [Dugongs and Manatees (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/31228)
 This simple mod adds two new sea creatures to Skyrim's waters. These are placed (for the most part) only along the northern coast. A bit of extra life to Skyrim!
 ### [Soul Trees (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/30368)
@@ -27,7 +29,10 @@ This overhaul mod brings back a cut type of Gargoyle, and modifies the existing 
 ### [Ice Titans (Hidden)](https://www.nexusmods.com/skyrimspecialedition/mods/47181)
 A creature mod from Mihail, this mod adds huge giant-like creatures to some of the cold areas of Skyrim. These beasts are even taller than the Giants of Skyrim, and will force you to change your route if you are not prepared for them.
 ### [Bone Colossus](https://www.nexusmods.com/skyrimspecialedition/mods/24521)
-### Leshens
+"Bone Colossi are large undead golems formed from thousands of bones gathered together in a vaguely humanoid form and animated using powerful necromancy. They are conjured from piles of osseous matter by Bonemasters and use small Bonelings as their minions."
+
+These powerful creatures can only be found deep within dungeons, usually accompanied by a powerful Necromancer (but not always). These beasts of Necromancy are huge, deal powerful blows, and can overrun you with their Boneling minions. When delving into a dungeon, always be on the lookout!
+### [Leshens (Old Gods of the Hunt)](https://www.nexusmods.com/skyrimspecialedition/mods/27520)
 ### Crystal Golems
 ### Iron Golems
 ### War Revenants
