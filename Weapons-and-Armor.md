@@ -3,6 +3,7 @@
 https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md
 
 ## Artifact Mods
+We are using a variety of different artifact mods, all of which have been patched together to ensure that every unique equipment in the game is *truly* unique. 
 ### Zim's Immersive Artifacts
 ### ArteFakes - Unique Artifacts Replacer
 ### Unique Unique's Re-Ported
