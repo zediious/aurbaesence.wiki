@@ -80,7 +80,7 @@ Wildcat also significantly increases the damage output of both you and your enem
 
 Valhalla Combat is a newer combat overhaul, that is focused on bringing some modern Action-RPG combat concepts to Skyrim. We are utilizing the Timed Blocking and Stamina modifications from this mod instead of Wildcat. You will completely change the way you manage your stamina with this mod. If you run out of stamina, you will enter an *exhausted* state, where you deal half as much damage. This state will end once you have fully regenerated your stamina.
 
-Blocking has also been overhauled, using the same mechanics from the mod author's original blocking mod, [Shield of Stamina](https://www.nexusmods.com/skyrimspecialedition/mods/62137). Blocking will now use your stamina instead of health, as long as you have enough stamina to tank all the damage. This incentivizes you to use a shield much more than vanilla, where you cannot block all damage even at 100 block will all perks.
+Blocking has also been overhauled, using similar mechanics from the mod author's original blocking mod, [Shield of Stamina](https://www.nexusmods.com/skyrimspecialedition/mods/62137). Performing a Timed Block will now deal you no damage, as long as you have enough stamina to tank all the damage. This incentivizes you to use a shield much more than vanilla, where you cannot block all damage even at 100 block will all perks.
 
 Successful **light** attacks that hit an enemy no longer deplete your stamina, they *regenerate* it, incentivizing you to perform long combo chains using our new combat framework, MCO. Power attacks will till deplete your stamina, and missed light attacks will also do so. Your stamina will regenerate 5x faster by default, helping you maintain a healthy combat state.
 
@@ -88,7 +88,7 @@ Successful **light** attacks that hit an enemy no longer deplete your stamina, t
 
 "Elden Ring has a lovely guard counter system. Pressing power attack key shortly after blocking an attack, you do a "guard counter" that deals additional damage. This mod brings its mechanic to Skyrim."
 
-As it was very simply put in the original description, this mod adds Elden Ring's guard counter mechanic to the game. This adds another layer of complexity to combat. increasing the options you have when dealing with enemies.
+As it was very simply put in the original description, this mod adds Elden Ring's guard counter mechanic to the game. You can perform this action by power attacking immediately after a successful block. This adds another layer of complexity to combat. increasing the options you have when dealing with enemies.
 
 ## [zxlice's Backstab and Parry](https://www.nexusmods.com/skyrimspecialedition/mods/43436)
 
