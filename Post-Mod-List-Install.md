@@ -29,16 +29,15 @@ By default, MCM Recorder will run a custom preset that has been created for this
 
 ### Shadow of Skyrim
 
-MCM Recorder successfully configures this mod most of the time, but occasionally it does not (this is being looked into). Check if it was enabled by doing the following;
-
 1) Go to the *Shadow of Skyrim* MCM menu, open the General tab.
 2) Open a different tab in the Shadow of Skyrim MCM menu.
 3) Open the general tab again.
 
-If the "Enabled" checkbox is not checked, check it and allow the mod to initialize. Then, you need to open the MCM menu again and select the following options to set the settings to what MCM Recorder is supposed to set them to.
+Check the "Enabled" checkbox and allow the mod to initialize. Make sure you see "Shadow of Skyrim Initialized" at the top left of your screen after it takes you out of the MCM menu. Then, you need to open the MCM menu again and select the following options to set the settings.
 
 1) Respawn Tab > Respawn Location > Set to **Last Location**
-2) Developer Tab > Check Enable Developer Mode AND Alternate Start Compatibility (this is the only necessary setting)
+2) Defeat Tab > Bleedout Style > Set to Animation(this is a vital setting)
+2) Developer Tab > Check Enable Developer Mode AND Compatibility Mode AND Alternate Start Compatibility (these are vital settings)
 
 ### Thieves Guild Requirements
 
