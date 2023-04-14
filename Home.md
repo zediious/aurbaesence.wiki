@@ -38,6 +38,8 @@ This list **does NOT support** any additional Creation Club content beyond the f
 
 Support is **not** provided for adding to, changing, or removing mods from the modlist. If you’re uncertain of how to use xEdit at a minimum, making any changes at all is a great way to have a **Bad Time™**.
 
+Do NOT update the mods from [this page](https://www.nexusmods.com/skyrimspecialedition/mods/87783) (or any mod for that matter) without updating the whole list. Also a great way to have a **Bad Time™**.
+
 Often, antivirus software can flag certain mod files as malicious. These will always be a false positive with this mod list. It is recommended that you set an exclusion within your antivirus for the directories you will be installing Wabbajack and this mod list. For instructions on doing so with Windows Defender, [you can click here](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
 ## Credits & Thanks
