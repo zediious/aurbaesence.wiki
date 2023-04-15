@@ -1,4 +1,6 @@
-*This page is in progress*
+
+![full_layout](https://user-images.githubusercontent.com/12464778/232255511-31cf4676-d164-492b-a92e-70381cd2d407.png)
+
 
 # HUD and Camera
 
