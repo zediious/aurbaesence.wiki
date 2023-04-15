@@ -1,5 +1,3 @@
-> There may be some more mods I need to add here. I will need to cross-reference with the original TPF list to find what I've actually added over time.
-
 The graphics and visual improvements in this list are based on the improvements brought by The Phoenix Flavor. Below are some mods that have been added to further enhance the graphics and visual effects.
 
 ## [Enhanced Volumetric Lighting and Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/63725)
