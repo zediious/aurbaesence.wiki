@@ -29,7 +29,7 @@
 > # Other List Information
 
 - [Changelog](https://github.com/zediious/tpfz-sprinkles/blob/main/CHANGELOG.md)
-- [Leveled List Additions](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
+- [Added Equipment](https://github.com/zediious/tpfz-sprinkles/blob/main/Added%20Equipment.md)
 - [Load Order Library Modlist](https://loadorderlibrary.com/lists/zediious-mod-list)  
 - [Mods on the Radar](https://github.com/zediious/tpfz-sprinkles/wiki/Mods-on-the-Radar)
 
