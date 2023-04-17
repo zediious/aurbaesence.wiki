@@ -2,6 +2,8 @@
 
 > This section will contain a lot of mods at first, and I will slowly separate them into more distinct sections that make sense.
 
+- Adjustable Attribute Consumption
+
 - Lawless
 
 - Loki's Wade in Water
