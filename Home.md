@@ -2,7 +2,7 @@
 
 ### A Skyrim mod list based on The Phoenix Flavor
 
-Current version: 4/15/2023 v0.9.3.2
+Current version: 4/16/2023 v0.9.3.3
 
 Mod List + Archive Total Size: ~300GB
 
