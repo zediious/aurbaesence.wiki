@@ -9,6 +9,7 @@
 
 > # Gameplay Guide - WIP
 
+- [Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
 - [Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character)
 - [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
