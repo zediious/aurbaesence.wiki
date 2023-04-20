@@ -74,3 +74,5 @@ When selecting your starting scenario with Alternate Perspective by talking to "
 - It is recommended that you do not load autosaves as a rule. They are kept on by default, because I like to live a *little* over the edge, and want a fail-safe in the event that I forget to save. You are welcome to (and probably should) disable autosaves, and only rely on manually-initiated saves. If you want to read more about the subject, check out **mator's** [response to a discussion on the topic here](https://www.reddit.com/r/skyrimmods/comments/7bkazq/comment/dpj3cx7/)
 
 - Wabbajack supports updating/upgrading over an existing installation, but it will automatically delete any files that aren’t used for the modlist installation. This means if you have changed the modlist in any way, Wabbajack will delete those changes and **may even delete your saves.** Keep backups of any changes you do make (as ill-advised as making changes may be).
+
+## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim) 
