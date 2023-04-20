@@ -13,3 +13,5 @@ That said, this mod is **not enabled** by default, since MCM Recorder is unable 
 - Respawn Tab > Respawn Location > Set to **Last Location**
 - Defeat Tab > Bleedout Style > Set to Animation(this is a vital setting)
 - Developer Tab > Check Enable Developer Mode AND Compatibility Mode AND Alternate Start Compatibility (these are vital settings)
+
+## [NEXT -> Gameplay Guide - Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character) 
