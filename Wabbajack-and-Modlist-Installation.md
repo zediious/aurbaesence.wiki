@@ -10,7 +10,7 @@
 5. Ensure that Wabbajack.exe is placed in C:\Wabbajack.
 
 ## Mod List Installation
-1. Open the Wabbajack.exe downloaded earlier, and wait for it to open. Click the left-most button in the main center area labelled **"Browse Mod Lists"**
+1. Open the Wabbajack.exe downloaded earlier, and wait for it to open. Click the left-most button in the main center area labeled **"Browse Mod Lists"**
 
 2. Check the **"Show Unofficial Lists"** checkbox at the top of the window. Then, search for "Zed" in the search box. Hover over the filtered **"The Phoenix Flavor - Zediious Sprinkles"** mod list, and click the Download button. After that has completed, click the Play button that has replaced the Download button.
 
