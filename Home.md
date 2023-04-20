@@ -12,6 +12,8 @@ Welcome to the Wiki for The Phoenix Flavor - Zediious Sprinkles! This mod list s
 
 As time has passed, and more revolutionary combat/animation mods have been released, this mod list now encompasses what I consider to be the perfect, modern Skyrim. Nearly everything in the game has been touched, in an effort to bring the game to a modern standard, and to make it a game I could play endlessly.
 
+I have enjoyed playing and creating this mod list immensely, I hope it brings you the same joy it has brought to me :)
+
 ### Completely Overhauled Combat / General Animation Overhaul
 
 Every aspect of vanilla combat has been nearly completely removed, in favor of mechanics that enforce a tactical playstyle, as well as look and behave like a modern Action RPG. It would be fair to say we now have "Dark Souls" combat, but many of the mechanics are inspired by other modern Action RPGs.
@@ -39,8 +41,6 @@ We are also adding a wide variety of New Creature mods to the game, from renowne
 ### Custom Leveled Lists with mod-added Equipment
 
 To seal it all off, this list is accompanied by a completely customized set of leveled lists for both armors and weapons, containing a massive number of mod-added equipment. Every leveled list has been curated by hand, carefully choosing what should go where and balancing the stats of the new equipment to match the tier they are placed in. It will not be uncommon for you to never see a particular piece of vanilla equipment again, instead finding new equipment you may have never seen before! This not only increases your general loot variety, it increases the diversity of armors and weapons across every NPC in the game, and provides you with a large number of choices in equipping yourself. Some equipment that has been added can only be crafted, and you can easily request a blacksmith to do so with the [Honed Metal](https://www.nexusmods.com/skyrimspecialedition/mods/61015) mod.
-
-I have enjoyed playing and creating this mod list immensely, I hope it brings you the same joy it has brought to me :)
 
 ## Warnings/Disclaimers
 
