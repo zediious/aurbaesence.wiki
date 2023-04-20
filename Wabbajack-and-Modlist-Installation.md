@@ -10,11 +10,11 @@
 5. Ensure that Wabbajack.exe is placed in C:\Wabbajack.
 
 ## Mod List Installation
-1. Download the latest [mod list .wabbajack file](https://drive.google.com/drive/folders/1T34Kdhm9UC6soylcPfMPODPD-lVpAv7o?usp=sharing). In the future, you will be able to install the modlist from the Wabbajack gallery UI, and these instructions will change.
+1. Open the Wabbajack.exe downloaded earlier, and wait for it to open. Click the left-most button in the main center area, "Install Mod List"
 
-2. Once downloaded, open the Wabbajack.exe you downloaded earlier. Once opened, click the "Install From Disk" button. Change the "Target Modlist" field to point to the downloaded .wabbajack file from the previous step.
+2. Check the "Show Unofficial Lists" checkbox at the top of the window. Then, search for "Zed" in the search box. Hover over the filtered *"The Phoenix Flavor - Zediious Sprinkles"* mod list, and click the Download button. After that has completed, click the Play button that has replaced the Download button.
 
-3. Set the Installation Location to C:\tpfzs (or wherever you created that directory). The download location does not need to be set manually unless you have drive space limitations. Downloading to a separate folder is fine (for example, on a HDD), but as before it is recommended that the actual install be placed on a SSD. **Important!:** Do not install the modlist to your Skyrim SE installation folder OR the folder that Wabbajack.exe is in. Seriously, this is VERY important. If you are at all confused by this, PLEASE reach out on our Discord!
+3. In the following window, set the Installation Location to C:\tpfzs (or wherever you created that directory). The download location does not need to be set manually unless you have drive space limitations. Downloading to a separate folder is fine (for example, on a HDD), but as before it is recommended that the actual install be placed on a SSD. **Important!:** Do not install the modlist to your Skyrim SE installation folder OR the folder that Wabbajack.exe is in. Seriously, this is VERY important. If you are at all confused by this, PLEASE reach out on our Discord!
 
 4. Click Run.
 
