@@ -21,3 +21,5 @@ This mod is mostly for role-playing, you can completely avoid the mod if it does
 This mod adds a very simple and non-intrusive class system to the game, that can work alongside Dealing with Backstories perfectly. Within this mod's MCM menu, you can select a number of classes that your character can use. Each of these classes will "level up" as you perform relevant tasks to the class while it is in use. Each of these classes provide relevant buffs, and you gain more as you level the class.
 
 As you master classes, you will unlock new specialized classes based on the classes you have previously mastered. This can allow you to develop a very specialized character with buffs that assist your play style.
+
+## [NEXT -> Gameplay Guide - Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys) 
