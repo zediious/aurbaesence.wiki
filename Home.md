@@ -61,6 +61,7 @@ Often, antivirus software can flag certain mod files as malicious. These will al
 ## Credits & Thanks
 - The Phoenix Flavor created by foreverphoenix
 - ForgottenGlory and/or inire for their documentation, which was used a base for this.
+- Halgari and other contributors for creating Wabbajack, a magical black box that allows me to distribute my list. 
 - All the mod authors for creating content to extend this game.
 
 ## [NEXT -> System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
