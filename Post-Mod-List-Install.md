@@ -53,10 +53,6 @@ After you have entered an exterior world space for the first time, DynDOLOD will
 
 You are welcome to change the other MCM configurations as you wish, especially hotkeys. Do note, however, that some options may change the experience drastically, or introduce bugs that are alleviated by disabling that setting. If you are unsure, please ask in our Discord about the setting.
 
-## Selecting your Alternate Start
-
-When selecting your starting scenario with Alternate Perspective by talking to "The Messenger", it is likely that the menu for selecting your scenario will not register your choice on the first click. It is recommend that you select whatever choice you want twice, to ensure the choice is properly selected. Make a save before you enter the door!
-
 ## Final Thoughts & Best Practices
 
 - Report any bugs/issues or anything remotely odd on our [issue tracker!](https://github.com/zediious/tpfz-sprinkles/issues) Reporting issues you find helps to make this mod list better for everyone :)
