@@ -12,7 +12,7 @@ If you use the **"Remember your Past"** power, you will enter a special area whe
 
 These traits are not made immediately obvious from the selections. This is by design, you are meant to choose options that would suit your character, which will in turn give you a set of buffs/debuffs that suit your choices. You will also receive starting skill changes based on these choices.
 
-After you have exhausted all options in the tome, walk into the dark end of the hallway and wait. The mod takes some time to finalize everything and send you back to your original location. You can run around and look at the things that are in the hall to pass time.
+After you have exhausted all options in the tome, walk into the dark end of the hallway and press E (there is another invisible activator here). The mod takes some time to finalize everything and send you back to your original location. You can run around and look at the things that are in the hall to pass time.
 
 This mod is mostly for role-playing, you can completely avoid the mod if it does not interest you. 
 
