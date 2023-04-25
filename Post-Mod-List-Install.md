@@ -23,7 +23,7 @@ Occasionally, Wabbajack and/or Rootbuilder can place files that were installed b
 If you are *sure* you have performed Step 1, then those file should not be in the Overwrite again. If you find this is not the case, reach out on our Discord.
 
 The only files/directories that would be in the Overwrite mod after launching the game are as follows;
-- NetScriptFramework
+- NetScriptFramework (if you experience a crash, logs go here)
 - Platform
 - Root/log files
 - SKSE/log files
