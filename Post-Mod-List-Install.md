@@ -10,6 +10,23 @@ ENB is not required per se to use this mod list, but many visual mods in the lis
 
 As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
 
+## Check your Overwrite Directory
+
+Occasionally, Wabbajack and/or Rootbuilder can place files that were installed by other mod lists and/or were already in your Skyrim installation folder inside the Overwrite directory for this mod list. This can cause a number of issues, including extremely long loading times or not loading at all. Perform the following steps to ensure this directory is not interfered with by other files.
+
+1. If you did not perform the steps [here](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-SSE-Install), you MUST do so. If you are knowledgeable, you may be able to remove files from this directory that should not be there and then simply verify your game install. If you do not understand this, PLEASE follow the directions in the link above.
+
+2. In the left pane of Mod Organizer, scroll all the way to the bottom, where you will find an "Overwrite" mod underneath the "To Test" separator. Double click this.
+
+3. If you have not run the game yet, this mod/directory should be *completely* empty. If it is not, *double check* that you have performed Step 1. If you have, simply select all of the files inside of the Overwrite mod, right click them, and delete.
+
+If you are *sure* you have performed Step 1, then those file should not be in the Overwrite again. If you find this is not the case, reach out on our Discord.
+
+The only files/directories that would be in the Overwrite mod after launching the game are as follows;
+- NetScriptFramework
+- Platform
+- Root/d3d9x.log
+
 ## Launching the Game
 The hard part is now over. Carry on, the end is in sight!
 
