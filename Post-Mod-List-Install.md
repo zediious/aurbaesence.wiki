@@ -25,7 +25,8 @@ If you are *sure* you have performed Step 1, then those file should not be in th
 The only files/directories that would be in the Overwrite mod after launching the game are as follows;
 - NetScriptFramework
 - Platform
-- Root/d3d9x.log
+- Root/log files
+- SKSE/log files
 
 ## Launching the Game
 The hard part is now over. Carry on, the end is in sight!
