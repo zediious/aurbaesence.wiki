@@ -9,6 +9,8 @@
 
 > # Mod List Tweaks
 
+- [Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking)
+
 > # Gameplay Guide - WIP
 
 - [Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
