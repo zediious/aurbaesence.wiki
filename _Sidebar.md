@@ -7,6 +7,8 @@
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 - [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
+> # Mod List Tweaks
+
 > # Gameplay Guide - WIP
 
 - [Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
