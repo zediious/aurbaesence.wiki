@@ -7,7 +7,7 @@
 - [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
 - [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
 
-> # Mod List Tweaks
+> # Mod List Tweaks - WIP
 
 - [Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking)
 
