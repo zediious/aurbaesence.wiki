@@ -54,8 +54,6 @@ IF you decide to [change the block key](https://github.com/zediious/tpfz-sprinkl
 ### Shadow of Skyrim
 
 1) Go to the *Shadow of Skyrim* MCM menu, open the General tab.
-2) Open a different tab in the Shadow of Skyrim MCM menu.
-3) Open the general tab again.
 
 Check the "Enabled" checkbox and allow the mod to initialize. Make sure you see "Shadow of Skyrim Initialized" at the top left of your screen after it takes you out of the MCM menu. Then, you need to open the MCM menu again and select the following options to set the settings.
 
