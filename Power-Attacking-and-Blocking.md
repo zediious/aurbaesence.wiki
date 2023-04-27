@@ -13,3 +13,5 @@ In this mod list, we use Dual Wield Parrying SKSE to modify our block hotkey to 
 1. In the left pane of Mod Organizer, use the search bar at the bottom to search for "For Honor", and uncheck the "For Honor Power Attack" mod.
 
 If you only wanted to change the power attack key back to the default, this is all you need to do. If you want to change it to something else besides the the Mouse Right-Click or hold Mouse Left-Click, you will need to use the [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) mod. I cannot provide support if you decide to use this. Read the mod description and posts!
+
+## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
