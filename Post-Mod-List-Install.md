@@ -89,4 +89,4 @@ You are welcome to change the other MCM configurations as you wish, especially h
 
 - Wabbajack supports updating/upgrading over an existing installation, but it will automatically delete any files that aren’t used for the modlist installation. This means if you have changed the modlist in any way, Wabbajack will delete those changes and **may even delete your saves.** Keep backups of any changes you do make (as ill-advised as making changes may be).
 
-## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim) 
+## [NEXT -> Mod List Tweaks - Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking) 
