@@ -10,6 +10,8 @@ ENB is not required per se to use this mod list, but many visual mods in the lis
 
 As mentioned earlier, I am planning to create a "Performance Version" of this list, that will not include any taxing graphical mods (including ENB). Stay tuned for that if you cannot use ENB and do not feel comfortable modifying the list yourself.
 
+For now, you have the option of disabling the default "Serio ENB - TPF Edits" in favor of "Ominous ENB". You can simply disable one and enable the other in the ENB mod category near the top of the left pane if you so choose.
+
 ## Check your Overwrite Directory
 
 Occasionally, Wabbajack and/or Rootbuilder can place files that were installed by other mod lists and/or were already in your Skyrim installation folder inside the Overwrite directory for this mod list. This can cause a number of issues, including extremely long loading times or not loading at all. Perform the following steps to ensure this directory is not interfered with by other files.
