@@ -49,7 +49,7 @@ By default, MCM Recorder will run a custom preset that has been created for this
 
 ### Valhalla Combat
 
-IF you decide to change the block key from Duel Wield Parrying SKSE, you will also need to change the block key in the Compatibility section of this mod. Dual Wield Parrying uses a different system to send the blocking action to the game, and Valhalla needs to know which key is initiating this separate action to properly start a timed block. If you are not rebinding your block key, you do not need to worry about this.
+IF you decide to [change the block key](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking) from Duel Wield Parrying SKSE, you will also need to change the block key in the Compatibility section of this mod. Dual Wield Parrying uses a different system to send the blocking action to the game, and Valhalla needs to know which key is initiating this separate action to properly start a timed block. If you are not rebinding your block key, you do not need to worry about this.
 
 ### Shadow of Skyrim
 
