@@ -8,6 +8,8 @@ In this mod list, we use Dual Wield Parrying SKSE to modify our block hotkey to 
 
 3. You will need to set the "ParryKey" value to a number that corresponds to a key, mouse button, or controller button "Dec" value [at this link](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). You can also set "ParryKey2" to have two keys you can use to block.
 
+If you do change your block key, you will also need to change the block key in the Compatibility section of Valhalla Combat's MCM. Dual Wield Parrying uses a different system to send the blocking action to the game, and Valhalla needs to know which key is initiating this separate action to properly start a timed block.
+
 ## Changing the Power Attack Key
 
 1. In the left pane of Mod Organizer, use the search bar at the bottom to search for "For Honor", and uncheck the "For Honor Power Attack" mod.
