@@ -47,7 +47,7 @@ At this point Mod Organizer will become "Locked", while the Skyrim executable is
 
 5. Once you see that no more items are appearing in the list in the top left, you can proceed to the next steps.
 
-6. Open the console with the [Tilde/Backtick Key](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.theitbase.com%2Fwp-content%2Fuploads%2F2020%2F01%2FBacktick.jpg&f=1&nofb=1&ipt=bf4ef1d8142feb86fa6843d17d61250c3a057c5b11f89931a61777c20f3de676&ipo=images) below your Escape key, and enter the following command `showracemenu`. This will re-open the Character Creation screen. Create your character and name them whatever you’d like.
+6. IF you had the bright screen issue when the Race Menu first appeared, open the console with the [Tilde/Backtick Key](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.theitbase.com%2Fwp-content%2Fuploads%2F2020%2F01%2FBacktick.jpg&f=1&nofb=1&ipt=bf4ef1d8142feb86fa6843d17d61250c3a057c5b11f89931a61777c20f3de676&ipo=images) below your Escape key, and enter the following command `showracemenu`. This will re-open the Race Menu screen. Create your character and name them whatever you’d like.
 
 ## The MCM Settings
 
