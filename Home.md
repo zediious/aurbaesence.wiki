@@ -66,7 +66,7 @@ Often, antivirus software can flag certain mod files as malicious. These will al
 
 ## Credits & Thanks
 - Halgari and other contributors for creating Wabbajack, a magical black box that allows me to distribute my list. 
-- The Phoenix Flavor created by foreverphoenix
+- The Phoenix Flavor created by foreverphoenix, which this mod list is based on.
 - ForgottenGlory and/or inire for their documentation, which was used a base for this.
 - All the mod authors for creating content to extend this game.
 
