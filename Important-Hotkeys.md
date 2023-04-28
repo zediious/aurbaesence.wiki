@@ -1,5 +1,5 @@
+![full_layout_v2](https://user-images.githubusercontent.com/12464778/235039321-74a98836-2ba1-478e-976d-cfa881dcb0f8.png)
 
-![full_layout](https://user-images.githubusercontent.com/12464778/232255511-31cf4676-d164-492b-a92e-70381cd2d407.png)
 
 Only newly added or changed vanilla hotkeys are listed here. If you do not see a keybind here, then it is as it is in vanilla. Let me know if you find this is not the case!
 
