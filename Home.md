@@ -44,6 +44,8 @@ To seal it all off, this list is accompanied by a completely customized set of l
 
 ## Warnings/Disclaimers
 
+When launching the game through Mod Organizer, **NEVER** click the "Unlock" button on the small window that Mod Organizer creates. This **WILL** cause issues! You will be reminded of this in the Post-Mod List Install section of the wiki.
+
 Wabbajack no longer requires that you have Nexus Premium to install the modlist, however, having Nexus Premium will cut your install time to a fraction of what it would be instead of downloading each mod individually (and save you a thousand clicks or so).
 
 As of the latest version, the modlist requires ~310GB (~121GB of Downloads/~189GB of Mods) of hard drive space on top of the ~14GB Skyrim: Special Edition base files. Installing onto an SSD is not required, but **strongly recommended**. You are welcome and recommended to use a separate drive for the downloaded archives, saving some space on the SSD storing the actual installed mod list. Download and installation times vary based on your computer and internet speeds but expect the entire process to take a couple of hours.
