@@ -30,18 +30,24 @@ The only files/directories that would be in the Overwrite mod after launching th
 - Root/d3dx9_42.log
 - SKSE/Plugin log files
 
-## Launching the Game
+## Launching the Game (PLEASE READ THIS SECTION! IT WILL PREVENT ISSUES!)
 The hard part is now over. Carry on, the end is in sight!
 
 1. In Mod Organizer 2, select SKSE from the drop-down menu next to the Run button and click Run. You should ALWAYS run the mod list with the SKSE executable, do NOT use the Skyrim SE executable. You can create a shortcut on your desktop if you wish using the Shortcut button under the Run button.
 
+#### DEFINITELY READ THIS
+
+At this point Mod Organizer will become "Locked", while the Skyrim executable is running. **Under NO circumstances, should you ever click the "Unlock" button while you are playing the game!** This includes immediately when it appears. Mod Organizer needs to be in this state for the mod list to launch and work properly. If you do click Unlock, you will more than likely be faced with Infinite Loading Screens, or other issues.
+
 2. Once Skyrim starts, create a new game. **Loading an old save at this point will corrupt that save, do not do this.**
 
-3. Create your character and name them whatever you’d like.
+3. Currently, there is an issue where the character creation screen is too bright. [This is being looked into](https://github.com/zediious/tpfz-sprinkles/issues/8). In the meantime, you should select the Race you want your character to be, and then move on to the next step. Rarely, the bright screen issue does not occur. If you can see your character clearly, then you can fully create your character now, and skip Step 6.
 
 4. **As soon as you gain control of your character, do nothing.** The mods are loading and this can take a little bit of time. You’ll see a list of mods initializing in the top left of the screen, and you will see automated messages telling you that your MCM is automatically being configured. Please, follow the instructions in these messages, and **DO NOT** do anything until notification messages have ceased. This may take a bit of time, but be patient. This only needs to happen on the first load into a new game.
 
 5. Once you see that no more items are appearing in the list in the top left, you can proceed to the next steps.
+
+6. Open the console with the [Tilde/Backtick Key](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.theitbase.com%2Fwp-content%2Fuploads%2F2020%2F01%2FBacktick.jpg&f=1&nofb=1&ipt=bf4ef1d8142feb86fa6843d17d61250c3a057c5b11f89931a61777c20f3de676&ipo=images) below your Escape key, and enter the following command `showracemenu`. This will re-open the Character Creation screen. Create your character and name them whatever you’d like.
 
 ## The MCM Settings
 
