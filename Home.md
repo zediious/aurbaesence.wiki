@@ -65,9 +65,9 @@ Do NOT update the mods from [this page](https://www.nexusmods.com/skyrimspeciale
 Often, antivirus software can flag certain mod files as malicious. These will always be a false positive with this mod list. It is recommended that you set an exclusion within your antivirus for the directories you will be installing Wabbajack and this mod list. For instructions on doing so with Windows Defender, [you can click here](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
 ## Credits & Thanks
+- Halgari and other contributors for creating Wabbajack, a magical black box that allows me to distribute my list. 
 - The Phoenix Flavor created by foreverphoenix
 - ForgottenGlory and/or inire for their documentation, which was used a base for this.
-- Halgari and other contributors for creating Wabbajack, a magical black box that allows me to distribute my list. 
 - All the mod authors for creating content to extend this game.
 
 ## [NEXT -> System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
