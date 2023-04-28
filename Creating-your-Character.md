@@ -4,6 +4,8 @@ We use two mods that allow us to further differentiate our characters, building 
 
 I've done my best do describe the mod below, but you should really read the mod page at the link above if you are interested in using this mod. It does a lot!
 
+You should ONLY use the Powers added by this mod after you have left the Alternate Perspective starting room (where you begin on a New Game). You should also either drop on the ground around you, or store away any items you have that you want to keep. Any non-quest items you have in your inventory will be removed when using the **"Remember your Past"** power.
+
 This mod adds three powers to your Spell menu. These three powers allow you to do a few different things in terms of how you your characters backstory will be formed.
 
 By using the power **"Forget your Past"** you will start the game like vanilla, with no additional buffs or debuffs, and with normal starting skills. This will also remove all three powers the mod adds from your powers menu.
