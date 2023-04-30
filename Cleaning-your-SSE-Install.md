@@ -14,4 +14,6 @@ As with any modlist, it is strongly recommended that you start with a clean, unm
 
 Your Skyrim should be updated to the latest version before installing the list, which the above process will ensure. This list runs on Skyrim 1.5.97, but expects your game to be updated to the latest version.
 
+This will also ensure that your Skyrim game folder has been completely cleaned of any non-vanilla files. **This is very important!**
+
 ## [NEXT -> Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
