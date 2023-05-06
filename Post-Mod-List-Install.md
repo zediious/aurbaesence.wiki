@@ -55,7 +55,7 @@ There is a major issue with **one** of the starting scenarios you can choose whe
 
 ## Main Quest Changes
 
-We use [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) do modify the pacing of the main quest. This mod makes changes to a LOT of familiar aspects of the main quest, so you may feel like something is not working correctly at times. Read the mod page thoroughly to know what to expect!
+We use [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) do modify the pacing of the main quest. This mod makes changes to a LOT of familiar aspects of the main quest, so you may feel like something is not working correctly at times. Read the mod page thoroughly to know what to expect! We are **NOT** using the Thieves Guild module of this mod.
 
 ## The MCM Settings
 
