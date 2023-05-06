@@ -53,6 +53,10 @@ At this point Mod Organizer will become "Locked", while the Skyrim executable is
 
 There is a major issue with **one** of the starting scenarios you can choose when speaking to "The Messenger". Under **NO CIRCUMSTANCES** should you select the "Dragonborn" -> "High Hrothgar" start. This scenario completes quests in ways that [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) does not support, completely breaking the main quest. I won't be *too* mad if you select this start and ask about it, but I will be sad because that means you did not *read*.
 
+## Main Quest Changes
+
+We use [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) do modify the pacing of the main quest. This mod makes changes to a LOT of familiar aspects of the main quest, so you may feel like something is not working correctly at times. Read the mod page thoroughly to know what to expect!
+
 ## The MCM Settings
 
 By default, MCM Recorder will run a custom preset that has been created for this mod list. Most MCM configuration menus will be automatically configured for you, using the recommended settings. You will, however, need to configure the MCM for a few mods;
