@@ -10,3 +10,5 @@ The mod list offers Dear Diary - Paper UI as the default UI texture/sound overha
 - Dear Diary - Dark Mode SkyUI Config
 
 Keep in mind that the main menu will always use the Paper version of the UI.
+
+## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
