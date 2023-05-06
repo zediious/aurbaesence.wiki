@@ -8,9 +8,7 @@ Mod List + Archive Total Size: ~310GB
 
 ## Preamble
 
-Before anything else, I will say that you MUST read everything in this Wiki that is linked at the bottom of this page, and further pages after it. The "Notable Mods" section in the right pane is optional, unless you wish to read about all the important mods in the list. It is VERY important that you read the main wiki pages to understand what steps need to be taken to enjoy this list to the fullest, and have it actually work. Thank you so much!
-
-<hr>
+> Before anything else, I will say that you MUST read everything in this Wiki that is linked at the bottom of this page, and further pages after it. The "Notable Mods" section in the right pane is optional, unless you wish to read about all the important mods in the list. It is VERY important that you read the main wiki pages to understand what steps need to be taken to enjoy this list to the fullest, and have it actually work. Thank you so much!
 
 Welcome to the Wiki for The Phoenix Flavor - Zediious Sprinkles! This mod list started life early 2021 as an installation of [The Phoenix Flavor](https://loadorderlibrary.com/lists/the-phoenix-flavour). The mods that The Phoenix Flavor comes with brought the game up to a perfect Vanilla+ setup. I realized that I wanted to make some changes, in the name of breaking that "Vanilla+" moniker, using TPF as a base for my adventure. I love Skyrim, but after you've played 3000+ hours, you begin to yearn for something *more*.
 
