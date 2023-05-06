@@ -10,6 +10,7 @@
 > # Mod List Tweaks - WIP
 
 - [Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking)
+- [Enabling Dark Mode Interface](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Dark-Mode-Interface)
 
 > # Gameplay Guide - WIP
 
