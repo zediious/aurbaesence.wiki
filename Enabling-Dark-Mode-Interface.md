@@ -3,6 +3,7 @@ The mod list offers Dear Diary - Paper UI as the default UI texture/sound overha
 1. *Disable* the following mods in the **INTERFACE** separator of the left pane of Mod Organizer;
 - Dear Diary - Paper SkyUI Menus
 - Paper UI Sounds
+- Sovngarde - A Nordic Font
 
 2. *Enable* the following mods in the **INTERFACE** separator of the left pane of Mod Organizer;
 - Dear Diary - Dark Mode
