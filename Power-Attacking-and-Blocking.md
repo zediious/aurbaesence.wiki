@@ -16,4 +16,4 @@ If you do change your block key, you will also need to change the block key in t
 
 If you only wanted to change the power attack key back to the default, this is all you need to do. If you want to change it to something else besides the the Mouse Right-Click or hold Mouse Left-Click, you will need to use the [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) mod. I cannot provide support if you decide to use this. Read the mod description and posts!
 
-## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
+## [NEXT -> Mod List Tweaks - Enabling Dark Mode Interface](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Dark-Mode-Interface)
