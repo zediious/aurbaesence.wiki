@@ -57,7 +57,11 @@ There is a major issue with **one** of the starting scenarios you can choose whe
 
 ## Main Quest and College of Winterhold Quest Changes
 
-We use [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) to modify the pacing of the main quest and the College of Winterhold questline. This mod makes changes to a LOT of familiar aspects of these quests, so you may feel like something is not working correctly at times. Read the mod page thoroughly to know what to expect! We are **NOT** using the Thieves Guild module of this mod.
+We use [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) to modify the pacing of the main quest and the College of Winterhold questline. This mod makes changes to a LOT of familiar aspects of these quests, so you may feel like something is not working correctly at times.
+
+In combination with [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666), you will not be able to start Saarthal until you have completed the quests for the masters of each school of magic.
+
+Read the mod page thoroughly to know what to expect! We are **NOT** using the Thieves Guild module of this mod.
 
 ## The MCM Settings
 
