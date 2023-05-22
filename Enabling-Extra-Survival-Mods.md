@@ -1,4 +1,4 @@
-**This is a WIP**
+**These mods have NOT been implemented yet. This Wiki page is made in advance of the mod list update.**
 
 #### Always remember that the list was *not* created around these, and they do not create my desired gameplay. They exist as an option so users that want that gameplay can still receive official support.
 
