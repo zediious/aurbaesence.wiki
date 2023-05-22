@@ -11,6 +11,7 @@
 
 - [Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking)
 - [Enabling Dark Mode Interface](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Dark-Mode-Interface)
+- [Enabling Extra Survival Mods](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Extra-Survival-Mods)
 
 > # Gameplay Guide - WIP
 
