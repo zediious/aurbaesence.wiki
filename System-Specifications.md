@@ -2,10 +2,12 @@ When running this mod list, my FPS is 60 in 99% of interior spaces, and can dip 
 
 If you have worse specifications or cannot deal with the performance described above, you can manually disable ENB and many of the texture mods in the list. I plan to create a "Performance Edition" of the mod list that will contain next to zero taxing graphical modifications.
 
-- CPU: Intel i7-9700K Boost Clock to 4.7GHz
-- RAM: 32GB 3200MHz
-- GPU: NVIDIA GTX 980 4GB (yes, this list runs on 4GB VRAM. VRAM related crashes occur very rarely if at all.)
-- Monitor: Some AOC IPS Panel 1920x1080 @60HZ
+| Spec Category | Default Profile |
+|     :---:    |     :---:     |
+| **CPU**   | Intel i7-9700K Boost Clock to 4.7GHz |  
+| **GPU**    | NVIDIA GTX 980 4GB with small OC       |
+| **Memory**    | 32GB 3200MHz     |
+| **Storage**    | WD Blue SATA SSD     |
 
 Skyrim is very heavy on processors. Generally, anything above 3GHz should be fine but I can’t guarantee it. With my hardware, I have no CPU bottleneck whatsoever.
 
