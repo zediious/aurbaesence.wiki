@@ -3,7 +3,7 @@ When running this mod list, my FPS is 60 in 99% of interior spaces, and can dip 
 If you have worse specifications or cannot deal with the performance described above, you can manually disable ENB and many of the texture mods in the list. I plan to create a "Performance Edition" of the mod list that will contain next to zero taxing graphical modifications.
 <div align=center>
 
-| Spec Category | Default Profile |
+| Category | My Specs |
 |     :---:    |     :---:     |
 | **CPU**   | Intel i7-9700K Boost Clock to 4.7GHz |  
 | **GPU**    | NVIDIA GTX 980 4GB with small OC       |
