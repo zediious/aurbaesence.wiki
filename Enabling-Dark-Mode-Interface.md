@@ -12,4 +12,4 @@ The mod list offers Dear Diary - Paper UI as the default UI texture/sound overha
 
 Keep in mind that the main menu will always use the Paper version of the UI.
 
-## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
+## [NEXT -> Mod List Tweaks - Enabling Extra Survival Mods](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Extra-Survival-Mods)
