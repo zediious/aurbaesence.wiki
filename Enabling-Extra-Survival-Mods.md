@@ -1,4 +1,4 @@
-**These mods have NOT been implemented yet. This Wiki page is made in advance of the mod list update.**
+**These mods are entirely optional, and are in-fact not how I personally prefer to play the list.**
 
 #### Always remember that the list was *not* created around these, and they do not create my desired gameplay. They exist as an option so users that want that gameplay can still receive official support.
 
@@ -20,3 +20,5 @@ Read the notes by hovering over the Notepad on each mod, to see any extra inform
 **4.** Make sure the remaining enabled plugins (all of them are below **Occlusion.esp**) follow the order in the following image
 
 ![Screenshot_1738](https://github.com/zediious/tpfz-sprinkles/assets/12464778/39452f5c-0e46-4356-8d4f-2dddb4ead13e)
+
+## [NEXT -> Gameplay Guide - Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
