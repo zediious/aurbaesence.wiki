@@ -4,7 +4,7 @@
 
 Current version: 5/22/2023 v0.9.4.1
 
-Mod List + Archive Total Size: ~310GB
+Mod List + Archive Total Size: ~300GB
 
 ## Preamble
 
