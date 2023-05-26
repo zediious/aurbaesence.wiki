@@ -41,7 +41,13 @@ Darkend provides an entirely new land to explore, filled with mystery and plenty
 
 The mod features a rich backstory that is revealed through gameplay, giving players a sense of purpose as they uncover the island's dark past. The island itself is beautifully crafted, with stunning visuals and attention to detail that immerses players in the eerie world.
 
-## The Wheels of Lull
+## [The Wheels of Lull](https://www.nexusmods.com/skyrimspecialedition/mods/748)
+
+"Return to Sotha Sil and enter the stranger side of TES lore, as you join the ranks of the mysterious Chronographers in this fully voiced DLC-sized mod that adds over a dozen new quests, multiple new armors and weapons, sprawling dungeons, unique boss fights, and much much more!"
+
+The Wheels of Lull offers a new quest that begins automatically, where you will be tasked with delving deep into the earth to help...someone. You will find yourself in the Clockwork City, a mechanical marvel hidden beneath the surface of Skyrim. The city is a labyrinthine network of gears, cogs, and intricate machinery, populated by some *interesting* beings!
+
+As players progress, they will uncover a deep and intricate storyline, delving into the secrets of the Clockwork City and its enigmatic creator. The mod features unique quests, memorable characters, and thought-provoking dialogues, offering a captivating narrative experience that expands upon the more "funky" aspects of Tamriel lore.
 
 ## Wyrmstooth
 
