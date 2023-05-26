@@ -32,7 +32,14 @@ This mod introduces a large new worldspace with numerous new quests, NPCS, and l
 
 ## UNSLAAD + fixes
 
-## Darkend
+## [Darkend](https://www.nexusmods.com/skyrimspecialedition/mods/10423)
+
+"Travel to the new island of Pharos, explore detailed environments, fight new enemies and discover an Ancient set of weapons of incredible power.
+No quest, no holding hand, heavily inspired by The Demon's/Dark Souls games."
+
+Darkend provides an entirely new land to explore, filled with mystery and plenty of spookiness! As detailed above, this mod's design is detailed after Souls games in terms of the "quests", areas, enemies/bosses, and loot.
+
+The mod features a rich backstory that is revealed through gameplay, giving players a sense of purpose as they uncover the island's dark past. The island itself is beautifully crafted, with stunning visuals and attention to detail that immerses players in the eerie world.
 
 ## The Wheels of Lull
 
