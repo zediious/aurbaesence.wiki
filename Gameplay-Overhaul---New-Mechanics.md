@@ -41,9 +41,11 @@ Shadow of Skyrim is an overhaul to the player death system. [Read it's Wiki page
 
 ### Manbeast
 
-## Open World Loot
+## [Open World Loot](https://www.nexusmods.com/skyrimspecialedition/mods/49681)
 
-- Cast Spells as Lesser Powers (maybe belongs in combat)
+"The goal of OWL is to provide an OPEN WORLD and immersive experience, let the player have a sense of progression as well as obtaining believable and balanced loots throughout your adventure and exploration."
+
+To put it simply, OWL will stop Skyrim from distributing very high-level loot to most enemies, even if you are a very high level yourself. This creates a much more believable world, where you will only rarely find very high value weapons. As part of the tweaks this mod list contains, we have added an IMMENSE amount of new weapons and armor to all the leveled lists in the game, so the "weaker" equipment you will find on most enemies will be of a very large variety!
 
 - Take a Peek - New Stealth Mechanic
 
@@ -108,5 +110,7 @@ Shadow of Skyrim is an overhaul to the player death system. [Read it's Wiki page
 - Honed Metal
 
 - Potion Combination and Separation
+
+- Cast Spells as Lesser Powers (maybe belongs in combat)
 
 ...
