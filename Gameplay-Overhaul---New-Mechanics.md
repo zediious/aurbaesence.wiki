@@ -4,19 +4,44 @@
 
 > This section will contain a lot of mods at first, and I will slowly separate them into more distinct sections that make sense.
 
-## Adjustable Attribute Consumption
+## [Adjustable Attribute Consumption](https://www.nexusmods.com/skyrimspecialedition/mods/78618)
 
 This mod is used to prevent us from consuming Stamina while outside of combat! This allows you to sprint as long as you would like, until you enter a combat state. Horses will still consume stamina always!
 
-- Lawless
+## [Lawless](https://www.nexusmods.com/skyrimspecialedition/mods/88080)
 
-- Loki's Wade in Water
+"Lawless is intended to be a complete overhaul of bandit enemies in Skyrim and Solstheim. This mod introduces 13 new bandit archetypes inspired by previous TES titles, all with unique strengths and weaknesses, as well as additional tiers for bandit spawns, leading to more diverse and powerful enemies throughout the game. All bandits have received stat and perk adjustments that fit their respective roles as enemies."
 
-- Shadow of Skyrim
+Succinctly put above, you will find a large variety in Bandit attack styles, spells, and more. They will also level with you to a larger degree than vanilla bandits.
 
-- SimonMagus overhauls
+## [Loki's Wade in Water](https://www.nexusmods.com/skyrimspecialedition/mods/42854)
 
-- Open World Loot
+This mod causes you to walk slower and slower, the deeper you get into water before swimming. This is a fantastic addition in my opinion, making you consider whether it's a good idea to step into water during combat, as well as providing an immersion boost when simply exploring.
+
+## [Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/65136)
+
+Shadow of Skyrim is an overhaul to the player death system. [Read it's Wiki page here!](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
+
+## SimonMagus overhauls
+
+### Adamant
+  - Hand to Hand
+
+### Mysticism
+
+### Apothecary
+
+### Thaumaturgy
+
+### Aetherius
+
+### Mundus
+
+### Scion
+
+### Manbeast
+
+## Open World Loot
 
 - Cast Spells as Lesser Powers (maybe belongs in combat)
 
