@@ -1,8 +1,12 @@
 > Outlining thoughts for later. Each mod will be expanded upon greatly.
 
+> Currently, the mods here are not in order of importance. They will be re-organized
+
 > This section will contain a lot of mods at first, and I will slowly separate them into more distinct sections that make sense.
 
-- Adjustable Attribute Consumption
+## Adjustable Attribute Consumption
+
+This mod is used to prevent us from consuming Stamina while outside of combat! This allows you to sprint as long as you would like, until you enter a combat state. Horses will still consume stamina always!
 
 - Lawless
 
