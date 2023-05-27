@@ -8,7 +8,7 @@
 
 This mod is used to prevent us from consuming Stamina while outside of combat! This allows you to sprint as long as you would like, until you enter a combat state. Horses will still consume stamina always!
 
-## [Lawless](https://www.nexusmods.com/skyrimspecialedition/mods/88080)
+## [Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)
 
 "Lawless is intended to be a complete overhaul of bandit enemies in Skyrim and Solstheim. This mod introduces 13 new bandit archetypes inspired by previous TES titles, all with unique strengths and weaknesses, as well as additional tiers for bandit spawns, leading to more diverse and powerful enemies throughout the game. All bandits have received stat and perk adjustments that fit their respective roles as enemies."
 
