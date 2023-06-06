@@ -3,6 +3,8 @@
 
 Only newly added or changed vanilla hotkeys are listed here. If you do not see a keybind here, then it is as it is in vanilla. Let me know if you find this is not the case!
 
+## SHIFT+ENTER for ENB Menu!
+
 
 # HUD and Camera
 
