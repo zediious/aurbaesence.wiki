@@ -3,8 +3,9 @@
 
 Only newly added or changed vanilla hotkeys are listed here. If you do not see a keybind here, then it is as it is in vanilla. Let me know if you find this is not the case!
 
-## SHIFT+ENTER for ENB Menu!
+# Important note!
 
+If you want to change keybinds in game with your keyboard, you **must** unplug your controllers. Otherwise, you will be unable to do so.
 
 # HUD and Camera
 
@@ -98,6 +99,9 @@ iEquip is used to set up equipment loadouts that allow you to quickly swap weapo
 - Dismount the horse
 
 # Misc
+
+### SHIFT+ENTER
+- Open the ENB configuration menu.
 
 ### Numpad ENTER
 - Select an object in the world for editing with Jaxonz Positioner. Check the MCM menu for the mod for a full list of hotkeys for moving items!
