@@ -13,6 +13,8 @@ If you have worse specifications or cannot deal with the performance described a
 
 </div>
 
+You should have Skyrim and this mod list installed onto an SSD. Using an HDD will induce lower framerates, stutters, and possibly other issues related to stability. If you have no choice, the list will *function*, but your experience will be degraded.
+
 Skyrim is very heavy on processors. Generally, anything above 3GHz should be fine but I can’t guarantee it. With my hardware, I have no CPU bottleneck whatsoever.
 
 I would also recommend 6GB of VRAM, however as shown above it is possible to run this list with 4GB of VRAM. When doing so, you may be exposed to occasional VRAM related crashes during extremely heavy moments, or stutters during those moments. In my experience, I am able to play 3+ hour long sessions on this list with no crashes, only very rarely do these crashes occur. While playing the game with 4GB VRAM, we are almost always dipping into our pagefile, runnning at 3.9/4GB of VRAM usage.
