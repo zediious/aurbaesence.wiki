@@ -90,16 +90,6 @@ Successful **light** attacks that hit an enemy no longer deplete your stamina, t
 
 As it was very simply put in the original description, this mod adds Elden Ring's guard counter mechanic to the game. You can perform this action by power attacking immediately after a successful block. This adds another layer of complexity to combat. increasing the options you have when dealing with enemies.
 
-## [zxlice's Backstab and Parry](https://www.nexusmods.com/skyrimspecialedition/mods/43436)
-
-"A SKSE plugin which allows player back stab and parry on human and draugr, skeleton, falmer etc., to make player have more choices in melee combat."
-
-This mod adds two new combat mechanics to the game. A Backstab and Timed Bashing mechanic.
-
-You can backstab an enemy by standing behind and close to an enemy, and using a light attack. This will initiate a backstab animation very similar to Souls games. This attack is not guaranteed to kill the one it is used on.
-
-The Timed Bash mechanic allows you to perform a "parry" very similar to a parry from Souls games. If an enemy is hit by a shield bash while attacking with a *light attack*, they will be placed into a state where you can initiate an executing animation, similar to the backstab animation start (but different. These new mechanics open up a variety of new play in combat.
-
 ## [Simple Weapon Swing Parry](https://www.nexusmods.com/skyrimspecialedition/mods/74326)
 
 "Between a weapon swing's animation and hit frame, an attacker enters a blocking state, parrying any attacks against them."
