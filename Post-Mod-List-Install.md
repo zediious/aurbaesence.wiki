@@ -95,6 +95,8 @@ You are welcome to change the other MCM configurations as you wish, especially h
 
 ## Final Thoughts & Best Practices
 
+- There is currently an issue with a World Encounter that begins at around level 20. [Follow this link to read the relevant issue and fix it](https://github.com/zediious/tpfz-sprinkles/issues/74). This will be fixed in the next version of the modpack (which will be save-unsafe)
+
 - Report any bugs/issues or anything remotely odd on our [issue tracker!](https://github.com/zediious/tpfz-sprinkles/issues) Reporting issues you find helps to make this mod list better for everyone :)
 
 - If you find a bug or anything weird in game, make sure to check the [current issues](https://github.com/zediious/tpfz-sprinkles/issues) before posting on Discord or making a new issue.
