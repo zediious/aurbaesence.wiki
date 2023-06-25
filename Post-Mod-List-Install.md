@@ -51,9 +51,11 @@ At this point Mod Organizer will become "Locked", while the Skyrim executable is
 
 6. IF you had the bright screen issue when the Race Menu first appeared, open the console with the [Tilde/Backtick Key](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.theitbase.com%2Fwp-content%2Fuploads%2F2020%2F01%2FBacktick.jpg&f=1&nofb=1&ipt=bf4ef1d8142feb86fa6843d17d61250c3a057c5b11f89931a61777c20f3de676&ipo=images) below your Escape key, and enter the following command `showracemenu`. This will re-open the Race Menu screen. Create your character and name them whatever you’d like.
 
-### Important Note
+### Important Notes
 
 There is a major issue with **one** of the starting scenarios you can choose when speaking to "The Messenger". Under **NO CIRCUMSTANCES** should you select the "Dragonborn" -> "High Hrothgar" start. This scenario completes quests in ways that [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) does not support, completely breaking the main quest. I won't be *too* mad if you select this start and ask about it, but I will be sad because that means you did not *read*.
+
+There is currently an issue with a World Encounter that begins at around level 20. [Follow this link to read the relevant issue and fix it](https://github.com/zediious/tpfz-sprinkles/issues/74). This will be fixed in the next version of the modpack (which will be save-unsafe)
 
 ## Main Quest and College of Winterhold Quest Changes
 
