@@ -46,6 +46,8 @@ To seal it all off, this list is accompanied by a completely customized set of l
 
 ## Warnings/Disclaimers
 
+There is currently an issue with a World Encounter that begins at around level 20. [Follow this link to read the relevant issue and fix it](https://github.com/zediious/tpfz-sprinkles/issues/74). This will be fixed in the next version of the modpack (which will be save-unsafe)
+
 When launching the game through Mod Organizer, **NEVER** click the "Unlock" button on the small window that Mod Organizer creates. This **WILL** cause issues! You will be reminded of this in the Post-Mod List Install section of the wiki.
 
 Wabbajack no longer requires that you have Nexus Premium to install the modlist, however, having Nexus Premium will cut your install time to a fraction of what it would be instead of downloading each mod individually (and save you a thousand clicks or so).
