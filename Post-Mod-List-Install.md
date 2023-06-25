@@ -107,7 +107,9 @@ You are welcome to change the other MCM configurations as you wish, especially h
 
 - When launching the game through Mod Organizer, **NEVER** click the "Unlock" button on the small window that Mod Organizer creates. This **WILL** cause issues!
 
-- Dodging will not use stamina until you reload a save on a new game.
+- It's recommended that after MCM configuration has finished, that you make a save, and reload that save before continuing.
+  - Dodging will not use stamina until you reload a save on a new game.
+  - Occasionally, certain UI elements will not appear until you reload a save on a new game.
 
 - **NEVER** save right after a loading screen. Wait 30 seconds before saving to let scripts finish executing.
 
