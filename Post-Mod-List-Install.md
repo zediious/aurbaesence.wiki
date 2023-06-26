@@ -59,6 +59,8 @@ At this point Mod Organizer will become "Locked", while the Skyrim executable is
 
 There is a major issue with **one** of the starting scenarios you can choose when speaking to "The Messenger". Under **NO CIRCUMSTANCES** should you select the "Dragonborn" -> "High Hrothgar" start. This scenario completes quests in ways that [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) does not support, completely breaking the main quest. I won't be *too* mad if you select this start and ask about it, but I will be sad because that means you did not *read*.
 
+If you plan to play the Dawnguard questline, there is an issue with beginning the quest in the current version. [Check this relevant issue to see how you can get around it.](https://github.com/zediious/tpfz-sprinkles/issues/75)
+
 There is currently an issue with a World Encounter that begins at around level 20. [Follow this link to read the relevant issue and fix it](https://github.com/zediious/tpfz-sprinkles/issues/74). This will be fixed in the next version of the modpack (which will be save-unsafe)
 
 ## Main Quest and College of Winterhold Quest Changes
