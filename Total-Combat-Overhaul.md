@@ -42,6 +42,10 @@ An animation pack designed for MCO. This animation pack covers Fists, Swords, Da
 
 Another MCO animation pack. This pack also covers similar weapons to Elden Rim Moveset Collection, but those are overriden. We are using this animation pack to fill in some of the missing weapons. These include Rapiers, Claws, Scimitars, Katanas, Spears, Pikes, Halberds and Quarterstaves. These weapon types are all added by our weapon mods, and they utilize the animations added by this mod.
 
+### [Skypia Aramusha Dual Katana Moveset](https://www.nexusmods.com/skyrimspecialedition/mods/84916)
+
+This mod from Skypia's "For Honor" series adds a Dual Katana moveset stylized after the "Aramusha" class in For Honor.
+
 ### [Basic Spear Animation](https://www.nexusmods.com/skyrimspecialedition/mods/74564)
 
 This mod adds spear combat animations for MCO. They are overriding Edgemaster, for the sake of a little variety in pole-arm animations. 
