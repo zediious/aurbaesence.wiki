@@ -26,8 +26,14 @@
 #### Without Nexus Premium
 5. Wabbajack will prompt you to click all the needed buttons to download the modlist. Be prepared for this to take a really long time, possibly more than one day. Also be aware that due to the amount of time required when installing this list manually, the list may update during the time it takes to install and you may need to start over if that happens. Put on some music or a TV show and make a day of it.
 
-Once complete, Wabbajack will say “Installation complete! You may exit the program.” If it does not, visit our Discord server for assistance. **Don’t forget to upload your log file!**  
+Once complete, Wabbajack will say “Installation complete! You may exit the program.” If it does not, visit our Discord server for assistance. **Don’t forget to upload your log file!** 
 
-If Wabbajack fails to download a particular mod, it means that the mod has likely been removed from the Nexus for a moderation reason. This also means that an update to the mod list is imminent. Feel free to report the problematic mod on Discord, but **do not ask other people to share older files as this is a violation of the Nexus ToS.** 
+If either of the following files fail to download when installing the list, download them manually from these links and place them in the downloads folder. Then, attempt to install the list again. Wabbajack seems to have made some CDN changes a few days ago, and I'm not sure if this is a temporary issue or not.
+
+[enbseries_skyrimse_v0488.zip](https://build.wabbajack.org/authored_files/direct_link/enbseries_skyrimse_v0488.zip_9a46659f-f1ba-4add-a498-0c75ed4352e5)
+
+[sforzinda_imitations.7z](https://build.wabbajack.org/authored_files/direct_link/sforzinda_imitations.7z_94733a04-d5be-4d18-8bcf-702abd8ca202)
+
+If Wabbajack fails to download a particular mod except for one of the above two, it means that the mod has likely been removed from the Nexus for a moderation reason. This also means that an update to the mod list is imminent. Feel free to report the problematic mod on Discord, but **do not ask other people to share older files as this is a violation of the Nexus ToS.** 
 
 ## [NEXT -> Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install) 
