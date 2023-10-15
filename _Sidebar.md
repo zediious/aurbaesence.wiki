@@ -1,23 +1,4 @@
-## [Preamble / Warnings and Disclaimers](https://github.com/zediious/tpfz-sprinkles/wiki)
 
-> # Installing the Mod List
-
-- [System Specifications](https://github.com/zediious/tpfz-sprinkles/wiki/System-Specifications)
-- [Cleaning your SSE Install](https://github.com/zediious/tpfz-sprinkles/wiki/Cleaning-your-SSE-Install)
-- [Wabbajack and Mod List Installation](https://github.com/zediious/tpfz-sprinkles/wiki/Wabbajack-and-Modlist-Installation)
-- [Post-Mod List Install](https://github.com/zediious/tpfz-sprinkles/wiki/Post-Mod-List-Install)
-
-> # Mod List Tweaks - WIP
-
-- [Power Attacking and Blocking](https://github.com/zediious/tpfz-sprinkles/wiki/Power-Attacking-and-Blocking)
-- [Enabling Dark Mode Interface](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Dark-Mode-Interface)
-- [Enabling Extra Survival Mods](https://github.com/zediious/tpfz-sprinkles/wiki/Enabling-Extra-Survival-Mods)
-
-> # Gameplay Guide - WIP
-
-- [Shadow of Skyrim](https://github.com/zediious/tpfz-sprinkles/wiki/Shadow-of-Skyrim)
-- [Creating your Character](https://github.com/zediious/tpfz-sprinkles/wiki/Creating-your-Character)
-- [Important Hotkeys](https://github.com/zediious/tpfz-sprinkles/wiki/Important-Hotkeys)
 
 > ### Notable Mods
 
